@@ -105,6 +105,7 @@ textarea,input,select{background:var(--paper);color:var(--ink);border-color:var(
 
 /* Pronunciation control on Dutch vocabulary cards */
 .flashcard-stage .pronounce-card{display:block;margin:10px auto 0;padding:8px 13px;font-size:13px;line-height:1.4;border:1px solid var(--line);border-radius:999px;cursor:pointer}
+.flashcard-stage .pronounce-card[hidden]{display:none}
 .flashcard-stage .pronounce-card:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 
 /* Give sticky lesson progress comfortable breathing room */
