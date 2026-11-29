@@ -1,38 +1,146 @@
 name: Publish daily Dutch lesson
 on:
   schedule:
-    # Two UTC hours cover 07:00 Europe/Amsterdam in CET and CEST.
-    - cron: "0 5,6 * * *"
+    # Separate expressions let delayed runs select the correct DST slot.
+    - cron: '0 5 * * *'
+    - cron: '0 6 * * *'
   workflow_dispatch:
+    inputs:
+      date:
+        description: 'Amsterdam date to publish or retry (YYYY-MM-DD, default run date)'
+        required: false
+        type: string
 permissions:
-  contents: write
+  contents: read
+  actions: read
 concurrency:
   group: dutch-daily-lesson
   cancel-in-progress: false
 jobs:
-  publish:
+  date:
     runs-on: ubuntu-latest
+    outputs:
+      date: ${{ steps.date.outputs.date }}
+    steps:
+      - name: Select the original run date and Amsterdam 07:00 slot
+        id: date
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CRON_EXPRESSION: ${{ github.event.schedule }}
+          REQUESTED_DATE: ${{ inputs.date }}
+        run: |
+          created_at=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .created_at)
+          export CREATED_AT="$created_at"
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import datetime as dt
+          import os
+          from zoneinfo import ZoneInfo
+
+          local = dt.datetime.fromisoformat(os.environ["CREATED_AT"]).astimezone(ZoneInfo("Europe/Amsterdam"))
+          date = local.date()
+          cron = os.environ["CRON_EXPRESSION"]
+          if cron:
+              expected_utc = dt.datetime.combine(date, dt.time(7), local.tzinfo).astimezone(dt.timezone.utc)
+              if int(cron.split()[1]) != expected_utc.hour:
+                  raise SystemExit(0)
+          if requested := os.environ["REQUESTED_DATE"]:
+              date = dt.date.fromisoformat(requested)
+              if date > local.date():
+                  raise SystemExit("Cannot publish a future date")
+          print(f"date={date.isoformat()}")
+          PY
+
+  publish:
+    needs: date
+    if: needs.date.outputs.date != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    outputs:
+      commit: ${{ steps.publish.outputs.commit }}
+      day: ${{ steps.publish.outputs.day }}
     steps:
       - uses: actions/checkout@v4
         with:
-          persist-credentials: true
+          ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
-      - name: Generate and publish
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install cover renderer and browser checks
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-cjk
+          python -m pip install CairoSVG==2.8.2
+          npm install --prefix "$RUNNER_TEMP/jianmu-browser" playwright@1.58.2
+          "$RUNNER_TEMP/jianmu-browser/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Generate, validate and commit one lesson
+        id: publish
         env:
+          LESSON_DATE: ${{ needs.date.outputs.date }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: gpt-4.1-mini
-          TZ: Europe/Amsterdam
-        run: python scripts/publish_dutch.py
-      - name: Commit changes
         run: |
-          if [ -n "$(git status --porcelain languages/dutch)" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add languages/dutch
-            git commit -m "Publish daily Dutch lesson"
-            git push
-          else
-            echo "No lesson changes to publish."
-          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          export NODE_PATH="$RUNNER_TEMP/jianmu-browser/node_modules"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git checkout --detach origin/main
+            base=$(git rev-parse HEAD)
+            result="$RUNNER_TEMP/jianmu-lesson-result"
+            python scripts/publish_dutch.py --date "$LESSON_DATE" --result "$result"
+            day=$(sed -n 's/^day=//p' "$result")
+            existing=$(sed -n 's/^existing=//p' "$result")
+            [[ "$day" =~ ^[0-9]{3}$ ]]
+            if [[ "$existing" == true ]]; then
+              break
+            fi
+            node --check assets/lesson-cards.js
+            node scripts/test_dutch_lesson.cjs "$day"
+            git diff --check
+            previous=$(printf '%03d' "$((10#$day - 1))")
+            git add -- "modules/language/dutch/lessons/day-$day.html" \
+              "modules/language/dutch/lessons/day-$previous.html" modules/language/dutch/index.html \
+              "assets/social/day-$day.svg" "assets/social/day-$day.png"
+            git diff --cached --check
+            git commit -m "Publish Dutch Day $day ($LESSON_DATE)"
+            if git push origin HEAD:refs/heads/main; then
+              break
+            fi
+            git fetch origin main
+            if [[ "$(git rev-parse origin/main)" == "$base" ]] || [[ "$attempt" == 3 ]]; then
+              exit 1
+            fi
+          done
+          echo "day=$day" >> "$GITHUB_OUTPUT"
+          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: publish
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml
+    with:
+      ref: ${{ needs.publish.outputs.commit }}
+
+  verify:
+    needs: [date, publish, deploy]
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.publish.outputs.commit }}
+      - name: Verify public lesson, catalog, navigation and cover
+        env:
+          LESSON_DAY: ${{ needs.publish.outputs.day }}
+          LESSON_DATE: ${{ needs.date.outputs.date }}
+          LESSON_COMMIT: ${{ needs.publish.outputs.commit }}
+        run: python3 scripts/verify_dutch_deploy.py "$LESSON_DAY" "$LESSON_DATE" "$LESSON_COMMIT"

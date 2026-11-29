@@ -1,0 +1,77 @@
+<!doctype html><html lang="zh-CN"><head><meta name="description" content="@@DESCRIPTION@@"><link rel="canonical" href="https://kkkallio.github.io/Jianmu/modules/language/dutch/lessons/day-@@NUMBER@@.html"><meta property="og:type" content="article"><meta property="og:site_name" content="建木 · Jianmu"><meta property="og:title" content="@@TITLE@@ · 建木"><meta property="og:description" content="@@DESCRIPTION@@"><meta property="og:url" content="https://kkkallio.github.io/Jianmu/modules/language/dutch/lessons/day-@@NUMBER@@.html"><meta property="og:image" content="https://kkkallio.github.io/Jianmu/assets/social/day-@@NUMBER@@.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://kkkallio.github.io/Jianmu/assets/social/day-@@NUMBER@@.png"><meta charset="utf-8"><link rel="icon" type="image/svg+xml" href="../../../../assets/jianmu.svg"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Day @@NUMBER@@ · @@TITLE@@</title><style>body{font:16px system-ui;background:#f5f8f5;color:#253c2d;margin:0}main{max-width:860px;margin:auto;padding:24px}section{background:white;border:1px solid #e0e9df;border-radius:16px;padding:24px;margin:18px 0}a{color:#276e48}button{background:#246e49;color:white;border:0;border-radius:8px;padding:11px 16px;cursor:pointer;margin:5px 0}textarea{width:98%;min-height:110px;font:inherit}input{margin:9px}p{line-height:1.6}.progress{background:#dce7dd;border-radius:30px;overflow:hidden;height:12px}.bar{height:100%;background:#369363;width:0;transition:width .3s}.muted{color:#68796d}.q{border-top:1px solid #eee;padding:12px 0}.q label{display:block;cursor:pointer}.term{font-size:23px;font-weight:700;text-align:center;padding:20px}.links a{display:block;margin:10px 0}</style><link rel="stylesheet" href="../../../../assets/site.css"><script>(function(){try{document.documentElement.dataset.theme=localStorage.getItem('jianmu-theme')||'light'}catch(e){}})();function toggleJianmuTheme(){const next=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=next;try{localStorage.setItem('jianmu-theme',next)}catch(e){}}</script></head><body><!-- generated-date: @@DATE@@ --><header class="site-header"><a class="site-brand" href="../../../../">建木 · JIANMU</a><button class="theme-toggle" onclick="toggleJianmuTheme()" aria-label="切换主题 · Toggle theme">◐</button></header><nav class="sub-nav" aria-label="学习导航 · Learning navigation"><a href="../../../../modules/language/">语言 · Language</a><a href="../../../../modules/language/dutch/">🇳🇱 荷兰语 · Dutch</a></nav><main class="lesson-page"><div class="lesson-sticky"><h1>第@@DAY_ZH@@天 · Day @@NUMBER@@ · @@TITLE@@</h1><div class="bilingual-copy"><p>@@TOPIC_ZH@@</p><p>@@TOPIC_EN@@ · @@LEVEL@@</p></div><p id="pct" aria-live="polite">从 0 到 B2 · From 0 to B2 · 0% · 0/8</p><div class="progress"><div id="bar" class="bar"></div></div></div><section id="vocab"><div class="section-title-row"><h2>1. 词汇 · Vocabulary</h2><div class="flashcard-toolbar"><button onclick="copyQuizlet()">复制到 Quizlet · Copy to Quizlet</button></div></div><div class="flashcard-stage"><div class="word-illustration" id="wordArt" role="img" aria-label="词汇插图 · Vocabulary illustration"></div><div class="term" id="term" lang="nl"></div><button type="button" class="pronounce-card" id="pronounce" onclick="pronounceDutchCard(words[idx][0])" aria-label="朗读荷兰语 · Pronounce Dutch" title="朗读荷兰语 · Pronounce Dutch">🔊</button></div><div class="flashcard-controls"><button onclick="prevCard()" aria-label="上一张 · Previous card">←</button><button onclick="flip()" aria-label="翻转 · Flip card">⟳</button><button onclick="nextCard()" aria-label="下一张 · Next card">→</button></div><p class="flashcard-counter" id="cardCount"></p></section>@@SECTIONS@@
+<nav class="lesson-bottom-nav" aria-label="课程导航 · Lesson navigation"><a href="day-@@PREVIOUS@@.html">← 上一课 · Previous day</a><a class="lesson-nav-home" href="../#lesson-grid">每日课程 · Daily lessons</a><span class="lesson-nav-disabled">下一课 · Next day →</span></nav></main><script>
+@@DATA@@
+let state={done:{},visited:[]},idx=0,flipped=false;
+function mark(k){state.done[k]=true;progress()}
+function progress(){const n=['vocab','grammar','listening','speaking','reading','writing','knm','review'].filter(x=>state.done[x]).length;const p=Math.round(n/8*100);document.getElementById('bar').style.width=p+'%';document.getElementById('pct').textContent='从 0 到 B2 · From 0 to B2 · '+p+'% · '+n+'/8'}
+function card(){document.getElementById('wordArt').textContent=arts[idx];document.getElementById('term').textContent=words[idx][flipped?1:0];document.getElementById('term').lang=flipped?'en':'nl';document.getElementById('pronounce').hidden=flipped;document.getElementById('cardCount').textContent=(idx+1)+'/'+words.length}
+function visit(){if(!state.visited.includes(idx))state.visited.push(idx);if(state.visited.length===words.length)mark('vocab');card()}
+function prevCard(){idx=(idx-1+words.length)%words.length;flipped=false;visit()}
+function nextCard(){idx=(idx+1)%words.length;flipped=false;visit()}
+function flip(){flipped=!flipped;card()}
+function copyQuizlet(){const s=words.map(x=>x[0]+'\t'+x[1]).join('\n');const fallback=()=>prompt('复制词卡 · Copy terms',s);if(navigator.clipboard){navigator.clipboard.writeText(s).catch(fallback)}else{fallback()}}
+function render(){
+ for(const [section,questions] of Object.entries(quizzes)){
+  const area=document.getElementById(section);
+  for(const [i,[prompt,options]] of questions.entries()){
+   const cell=document.createElement('div');
+   cell.className='q';
+   const question=document.createElement('b');
+   question.textContent=prompt;
+   cell.append(question);
+   if(options.length){
+    options.forEach((option,j)=>{
+     const label=document.createElement('label');
+     const radio=document.createElement('input');
+     radio.type='radio';radio.name=section+i;radio.value=j;
+     label.append(radio,' '+option);
+     cell.append(label);
+    });
+   }else{
+    const input=document.createElement('input');
+    input.type='text';input.className='fill-answer';input.name=section+i;
+    input.autocomplete='off';
+    input.setAttribute('aria-label','填写答案 · Fill in answer');
+    cell.append(input);
+   }
+   area.append(cell);
+  }
+ }
+}
+function check(section){const qs=quizzes[section];const complete=qs.every((q,i)=>{const el=q[1].length?document.querySelector('input[name="'+section+i+'"]:checked'):document.querySelector('input[name="'+section+i+'"]');return !!el&&!!el.value.trim()});if(!complete)return;const score=qs.filter((q,i)=>{const el=q[1].length?document.querySelector('input[name="'+section+i+'"]:checked'):document.querySelector('input[name="'+section+i+'"]');return q[1].length?+el.value===q[2]:q[2].some(v=>normalize(v)===normalize(el.value))}).length;document.getElementById(section+'Result').textContent='得分 · Score: '+score+'/'+qs.length;mark(section)}
+function normalize(s){return String(s).normalize('NFKC').toLocaleLowerCase('nl-NL').trim().replace(/[.!?]+$/,'').trim().replace(/\s+/g,' ')}
+function showSpeakingTask(n){
+ const buttons=document.querySelectorAll('[aria-controls^="speaking-task-"]');
+ for(const [i,button] of Array.from(buttons).entries()){
+  const active=i+1===n;
+  button.setAttribute('aria-pressed',String(active));
+  document.getElementById(button.getAttribute('aria-controls')).hidden=!active;
+ }
+ state.speakingViewed.add(n);
+ if(state.speakingViewed.size===buttons.length)mark('speaking');
+}
+function updateWriting(){
+ const draft=document.getElementById('draft').value.trim();
+ const count=draft?draft.split(/\s+/).length:0;
+ document.getElementById('writingCount').textContent=count+' 词 · Words (@@WRITING_MIN@@–@@WRITING_MAX@@)';
+ return count;
+}
+function submitWriting(){
+ const count=updateWriting();
+ const feedback=document.getElementById('writingFeedback');
+ if(!count){
+  feedback.textContent='请先输入邮件。 · Write your email first.';
+  return;
+ }
+ document.getElementById('writingExample').hidden=false;
+ const inRange=count>=@@WRITING_MIN@@&&count<=@@WRITING_MAX@@;
+ feedback.textContent=inRange?'字数符合目标。 · Word count within range.':'请核对目标字数。 · Check the target word count.';
+ if(inRange)mark('writing');
+}
+function readDialogue(){
+ speakDutchDialogue(dialogue.map(([speaker,text])=>({speaker,text})),{rate:.88});
+}
+state.speakingViewed=new Set([1]);
+render();visit();progress();
+
+</script><script src="../../../../assets/lesson-cards.js?v=@@DATE@@-day@@NUMBER@@"></script><script>(function(){function syncStickyOffsets(){const header=document.querySelector('.site-header'),nav=document.querySelector('.sub-nav');if(!header||!nav)return;document.body.style.setProperty('--jianmu-header-height',header.getBoundingClientRect().height+'px');document.body.style.setProperty('--jianmu-subnav-height',nav.getBoundingClientRect().height+'px')}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',syncStickyOffsets);else syncStickyOffsets();window.addEventListener('resize',syncStickyOffsets);if('ResizeObserver' in window){const observer=new ResizeObserver(syncStickyOffsets);const attach=()=>{document.querySelectorAll('.site-header,.sub-nav').forEach(el=>observer.observe(el))};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',attach);else attach()}})();</script></body></html>
