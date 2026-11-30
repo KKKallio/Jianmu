@@ -108,7 +108,8 @@ reading_title_nl, reading: 3 to 6 Dutch paragraphs; reading_notes:{zh,en}.
 writing:{title_zh,title_en,zh,en,example_nl:[3 to 5 paragraphs totaling 45–65 words]}.
 Specify in both languages a coherent Dutch writing task of 45–65 words.
 knm:{zh,en,nl} with a short civic-life explanation grounded in the fictional scenario.
-quizzes:{grammar,listening,reading,knm,review}. Each is an array of 2 to 6 objects
+quizzes:{grammar,listening,reading,knm,review}. Use 2–3 questions each for grammar, listening,
+reading and KNM, and 5–8 for cumulative review. Each question is an object
 {prompt_nl, options_nl, correct_index, accepted_nl, feedback_zh, feedback_en}.
 A choice uses 3 distinct options, a zero-based correct_index and an empty accepted_nl.
 A fill-in uses empty options_nl, null correct_index, and 1–4 acceptable nonempty Dutch variants.
@@ -195,7 +196,9 @@ def validate(data, inventory):
     modes = set()
     require(set(data["quizzes"]) == set(SECTIONS), "Incorrect quiz sections")
     for section, questions in data["quizzes"].items():
-        require(2 <= len(questions) <= 6, f"Incorrect quiz size: {section}")
+        minimum, maximum = (5, 8) if section == "review" else (2, 3)
+        require(minimum <= len(questions) <= maximum,
+                f"Incorrect quiz size for {section}: expected {minimum}–{maximum}, got {len(questions)}")
         for question in questions:
             fields(question, "prompt_nl", "feedback_zh", "feedback_en")
             require(not re.match(r"^\s*(?:Day\s*\d|第[一二三四五六七八九十百\d]+[课天])",

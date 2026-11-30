@@ -358,6 +358,38 @@
         "accepted_nl": [],
         "feedback_zh": "间接问句中 is 位于从句末尾。",
         "feedback_en": "The verb is goes at the end of the indirect question."
+      },
+      {
+        "prompt_nl": "Ik kom pas om elf uur, ___ ik eerst moet werken. (理由，从句)",
+        "options_nl": [],
+        "correct_index": null,
+        "accepted_nl": [
+          "omdat"
+        ],
+        "feedback_zh": "omdat 引出原因，动词组 moet werken 放在从句末尾。",
+        "feedback_en": "Omdat introduces a reason, with moet werken at the end of the clause."
+      },
+      {
+        "prompt_nl": "Je kunt van maandag tot en met vrijdag reageren. Welke dag is de laatste?",
+        "options_nl": [
+          "Donderdag.",
+          "Vrijdag.",
+          "Zaterdag."
+        ],
+        "correct_index": 1,
+        "accepted_nl": [],
+        "feedback_zh": "tot en met 表示包含最后一天，所以周五仍可回复。",
+        "feedback_en": "Tot en met includes the end date, so Friday is still an option."
+      },
+      {
+        "prompt_nl": "Ik heb ___ plattegrond bij me. Kun jij me de weg wijzen? (没有)",
+        "options_nl": [],
+        "correct_index": null,
+        "accepted_nl": [
+          "geen"
+        ],
+        "feedback_zh": "用 geen 否定不定名词 plattegrond。",
+        "feedback_en": "Use geen to negate the indefinite noun plattegrond."
       }
     ]
   }
