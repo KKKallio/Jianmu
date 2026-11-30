@@ -1,0 +1,364 @@
+{
+  "title_nl": "Helpen bij een buurtfeest",
+  "topic_zh": "协商社区庆典志愿任务",
+  "topic_en": "Negotiating a volunteer task at a neighbourhood event",
+  "level": "A2",
+  "words": [
+    {
+      "kind": "noun",
+      "nl": "de vrijwilliger",
+      "en": "volunteer"
+    },
+    {
+      "kind": "noun",
+      "nl": "het buurtfeest",
+      "en": "neighbourhood celebration"
+    },
+    {
+      "kind": "noun",
+      "nl": "het buurthuis",
+      "en": "community centre"
+    },
+    {
+      "kind": "noun",
+      "nl": "de buurtvereniging",
+      "en": "neighbourhood association"
+    },
+    {
+      "kind": "noun",
+      "nl": "de organisator",
+      "en": "organiser"
+    },
+    {
+      "kind": "noun",
+      "nl": "de kraam",
+      "en": "stall"
+    },
+    {
+      "kind": "noun",
+      "nl": "de tent",
+      "en": "tent"
+    },
+    {
+      "kind": "noun",
+      "nl": "de vrijwilligersploeg",
+      "en": "volunteer team"
+    },
+    {
+      "kind": "noun",
+      "nl": "de stoel",
+      "en": "chair"
+    },
+    {
+      "kind": "noun",
+      "nl": "de deelnemer",
+      "en": "participant"
+    },
+    {
+      "kind": "noun",
+      "nl": "de ontvangst",
+      "en": "welcoming or reception"
+    },
+    {
+      "kind": "noun",
+      "nl": "de garderobe",
+      "en": "cloakroom"
+    },
+    {
+      "kind": "noun",
+      "nl": "de plattegrond",
+      "en": "site map"
+    },
+    {
+      "kind": "noun",
+      "nl": "de taakverdeling",
+      "en": "division of duties"
+    },
+    {
+      "kind": "noun",
+      "nl": "de speelhoek",
+      "en": "play corner"
+    },
+    {
+      "kind": "verb",
+      "nl": "opbouwen; bouwde op; opgebouwd",
+      "en": "to set up or assemble"
+    },
+    {
+      "kind": "verb",
+      "nl": "opruimen; ruimde op; opgeruimd",
+      "en": "to tidy up"
+    },
+    {
+      "kind": "verb",
+      "nl": "uitdelen; deelde uit; uitgedeeld",
+      "en": "to hand out"
+    },
+    {
+      "kind": "verb",
+      "nl": "versieren; versierde; versierd",
+      "en": "to decorate"
+    },
+    {
+      "kind": "verb",
+      "nl": "tillen; tilde; getild",
+      "en": "to lift"
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "两者兼有",
+      "title_en": "Zowel … als",
+      "zh": "zowel … als 把两项都包含进来。用平行的词或短语，方便说明可承担的任务。",
+      "en": "Zowel … als includes both items. Use parallel words or phrases to state the tasks you can cover.",
+      "examples": [
+        {
+          "nl": "Ik kan zowel bezoekers ontvangen als folders uitdelen.",
+          "zh": "我既可以接待来访者，也可以发传单。",
+          "en": "I can both welcome visitors and hand out leaflets."
+        },
+        {
+          "nl": "De kraam is open op zowel zaterdag als zondag.",
+          "zh": "摊位周六和周日都开放。",
+          "en": "The stall is open on both Saturday and Sunday."
+        }
+      ]
+    },
+    {
+      "title_zh": "两者择一",
+      "title_en": "Ofwel … ofwel",
+      "zh": "ofwel … ofwel 用于明确给出两个可选方案。",
+      "en": "Ofwel … ofwel sets out two clear alternatives.",
+      "examples": [
+        {
+          "nl": "Ik help ofwel bij de kraam ofwel bij de ingang.",
+          "zh": "我可以在摊位或入口帮忙。",
+          "en": "I can help either at the stall or at the entrance."
+        },
+        {
+          "nl": "We bouwen de tent op ofwel vóór tien uur ofwel na de lunch.",
+          "zh": "我们要么十点前搭帐篷，要么午饭后搭。",
+          "en": "We set up the tent either before ten or after lunch."
+        }
+      ]
+    }
+  ],
+  "listening_title_nl": "Welke taak past bij jou?",
+  "dialogue": [
+    {
+      "speaker": "Amir",
+      "nl": "Ik wil zaterdag graag helpen bij het buurtfeest. Ik kan pas om elf uur komen."
+    },
+    {
+      "speaker": "Eva",
+      "nl": "De eerste ploeg bouwt de tent om negen uur op. Er is ook een ploeg die vanaf elf uur bezoekers ontvangt."
+    },
+    {
+      "speaker": "Amir",
+      "nl": "De tweede ploeg past beter. Ik kan zowel bezoekers ontvangen als plattegronden uitdelen."
+    },
+    {
+      "speaker": "Eva",
+      "nl": "Prima. We hebben ook iemand nodig die vanaf twaalf uur bij de speelhoek staat."
+    },
+    {
+      "speaker": "Amir",
+      "nl": "Ik kan tussen elf en één uur helpen, maar ik moet daarna weg. Hoe laat komt de volgende vrijwilliger?"
+    },
+    {
+      "speaker": "Eva",
+      "nl": "Om half één. Dan kun jij uitleggen welke activiteiten nog beginnen."
+    },
+    {
+      "speaker": "Amir",
+      "nl": "Goed. Is er een plek waar ik mijn jas kan laten?"
+    },
+    {
+      "speaker": "Eva",
+      "nl": "Ja, in het buurthuis. Meld je om elf uur bij de ingang."
+    }
+  ],
+  "speaking": [
+    {
+      "title_zh": "提出可行分工",
+      "title_en": "Offer a workable plan",
+      "zh": "你可以从 11:00 帮到 13:00，无法参加 09:00 的布置。提出你可以做的两项任务，并说明何时必须离开。",
+      "en": "You can help from 11:00 to 13:00 and cannot join the 09:00 setup. Offer two tasks and say when you need to leave.",
+      "example_nl": "Ik kan pas om elf uur komen. Ik kan zowel bezoekers ontvangen als folders uitdelen. Om één uur moet ik weg."
+    },
+    {
+      "title_zh": "交接任务",
+      "title_en": "Hand over a task",
+      "zh": "下一位志愿者到了。告诉对方地图放在哪里、儿童活动几点开始，以及有问题可以问谁。",
+      "en": "The next volunteer arrives. Explain where the maps are, when the children’s activity starts and whom to ask for help.",
+      "example_nl": "De plattegronden liggen bij de ingang. De activiteit voor kinderen begint om twee uur. Als je vragen hebt, kun je Eva bellen."
+    }
+  ],
+  "reading_title_nl": "Bericht aan de vrijwilligers",
+  "reading": [
+    "Beste vrijwilligers, het buurtfeest begint zondag om twaalf uur. Om tien uur bouwen we de kraampjes op. Wie helpt met opbouwen, komt om kwart voor tien naar het buurthuis.",
+    "Vanaf half twaalf ontvangt een tweede ploeg de bezoekers aan de hoofdingang. Bij regen verhuist de speelhoek naar binnen. De ontvangst blijft bij de hoofdingang.",
+    "Kun je pas na één uur komen? Help dan bij het uitdelen van plattegronden aan de ingang of bij het opruimen na vier uur.",
+    "Laat ons uiterlijk zaterdagavond weten hoe laat je kunt beginnen, hoe lang je kunt blijven en welke taak je kiest."
+  ],
+  "reading_notes": {
+    "zh": "bij regen 表示如果下雨。half twaalf 指 11:30。",
+    "en": "Bij regen means if it rains. Half twaalf means 11:30."
+  },
+  "writing": {
+    "title_zh": "报名并交代限制",
+    "title_en": "Sign up and explain your limits",
+    "zh": "你周日下午 13:30 到 15:00 有空，不能留到收尾。写 45–65 个荷兰语词，说明可用时间、选择任务和理由，并问该去哪里找组织者。",
+    "en": "You can help Sunday from 13:30 to 15:00 and cannot stay for cleanup. Write 45–65 Dutch words. State your hours, choose a task and give a reason, and ask where to find the organiser.",
+    "example_nl": [
+      "Beste organisatie,",
+      "Ik wil zondag graag helpen. Ik kan van half twee tot drie uur blijven, dus ik kan na vier uur niet mee opruimen. Ik deel graag plattegronden uit, omdat ik de buurt goed ken. Moet ik bij de hoofdingang wachten of kan ik mij eerst bij iemand in het buurthuis melden?",
+      "Groet, Amir"
+    ]
+  },
+  "knm": {
+    "nl": "Een buurtvereniging kan activiteiten organiseren met vrijwilligers. Vraag vooraf welke taken er zijn en aan wie je je kunt melden.",
+    "zh": "荷兰的社区协会可能由志愿者协助举办活动。报名时可以先说明自己的时间和能力，并问清报到和交接方式。这是虚构活动。",
+    "en": "Dutch neighbourhood associations may organise events with volunteers. When signing up, explain your availability and ask how to check in and hand over your task. This event is fictional."
+  },
+  "quizzes": {
+    "grammar": [
+      {
+        "prompt_nl": "Ik kan zowel folders uitdelen ___ bezoekers ontvangen.",
+        "options_nl": [],
+        "correct_index": null,
+        "accepted_nl": [
+          "als"
+        ],
+        "feedback_zh": "zowel … als 是固定搭配。",
+        "feedback_en": "Zowel pairs with als."
+      },
+      {
+        "prompt_nl": "Welke zin biedt twee alternatieven?",
+        "options_nl": [
+          "Ik help zowel binnen als buiten.",
+          "Ik help ofwel binnen ofwel buiten.",
+          "Ik help binnen en buiten."
+        ],
+        "correct_index": 1,
+        "accepted_nl": [],
+        "feedback_zh": "ofwel … ofwel 提出两个可选方案。",
+        "feedback_en": "Ofwel … ofwel offers two alternatives."
+      }
+    ],
+    "listening": [
+      {
+        "prompt_nl": "Waarom kiest Amir niet voor de eerste ploeg?",
+        "options_nl": [
+          "Hij kan pas om elf uur komen.",
+          "Hij kent Eva niet.",
+          "Hij wil geen jas meenemen."
+        ],
+        "correct_index": 0,
+        "accepted_nl": [],
+        "feedback_zh": "布置九点开始，而 Amir 十一点才能到。",
+        "feedback_en": "Setup starts at nine, but Amir is available from eleven."
+      },
+      {
+        "prompt_nl": "Hoe laat komt de volgende vrijwilliger?",
+        "options_nl": [
+          "Om één uur.",
+          "Om twaalf uur.",
+          "Om half één."
+        ],
+        "correct_index": 2,
+        "accepted_nl": [],
+        "feedback_zh": "half één 是 12:30。",
+        "feedback_en": "Half één means 12:30."
+      }
+    ],
+    "reading": [
+      {
+        "prompt_nl": "Waar is de speelhoek als het regent?",
+        "options_nl": [
+          "Bij de hoofdingang.",
+          "Binnen.",
+          "Bij de kraampjes."
+        ],
+        "correct_index": 1,
+        "accepted_nl": [],
+        "feedback_zh": "下雨时儿童区会搬到室内。",
+        "feedback_en": "The play corner moves indoors when it rains."
+      },
+      {
+        "prompt_nl": "Je kunt van half twee tot drie uur. Welke taak past?",
+        "options_nl": [
+          "Om tien uur opbouwen.",
+          "Na vier uur opruimen.",
+          "Plattegronden uitdelen."
+        ],
+        "correct_index": 2,
+        "accepted_nl": [],
+        "feedback_zh": "一点后可在入口发地图，清理要等到四点以后。",
+        "feedback_en": "Maps can be handed out after one, while cleanup starts after four."
+      },
+      {
+        "prompt_nl": "Wanneer moet je uiterlijk reageren?",
+        "options_nl": [
+          "Zaterdagavond.",
+          "Zondagochtend.",
+          "Zondag om twaalf uur."
+        ],
+        "correct_index": 0,
+        "accepted_nl": [],
+        "feedback_zh": "报名回复最迟在周六晚上。",
+        "feedback_en": "The reply is due by Saturday evening."
+      }
+    ],
+    "knm": [
+      {
+        "prompt_nl": "Je kunt geen zware tafels tillen. Wat kun je doen?",
+        "options_nl": [
+          "Je neemt elke taak aan.",
+          "Je vraagt naar een taak die bij je past.",
+          "Je zegt niets en blijft weg."
+        ],
+        "correct_index": 1,
+        "accepted_nl": [],
+        "feedback_zh": "事先说明限制并询问合适的任务。",
+        "feedback_en": "Explain your limit and ask for a suitable task."
+      },
+      {
+        "prompt_nl": "Je moet eerder weg dan afgesproken. Wat doe je?",
+        "options_nl": [
+          "Je vertelt het aan de organisator en spreekt een overdracht af.",
+          "Je gaat zonder iets te zeggen.",
+          "Je vraagt alle bezoekers om weg te gaan."
+        ],
+        "correct_index": 0,
+        "accepted_nl": [],
+        "feedback_zh": "及时告知并安排交接可以让活动继续。",
+        "feedback_en": "Telling the organiser and arranging a handover lets the event continue."
+      }
+    ],
+    "review": [
+      {
+        "prompt_nl": "Als het hard regent, ___ ik de plattegronden binnen uit. (uitdelen)",
+        "options_nl": [],
+        "correct_index": null,
+        "accepted_nl": [
+          "deel"
+        ],
+        "feedback_zh": "句首条件从句后用倒装，uitdelen 的前缀在主句末尾。",
+        "feedback_en": "Invert after the opening condition and place the separable prefix at the end."
+      },
+      {
+        "prompt_nl": "Welke vraag is beleefd en klopt?",
+        "options_nl": [
+          "Kunt u zeggen waar de ingang is?",
+          "Kunt u zeggen waar is de ingang?",
+          "Kunt u waar de ingang is zeggen waar?"
+        ],
+        "correct_index": 0,
+        "accepted_nl": [],
+        "feedback_zh": "间接问句中 is 位于从句末尾。",
+        "feedback_en": "The verb is goes at the end of the indirect question."
+      }
+    ]
+  }
+}

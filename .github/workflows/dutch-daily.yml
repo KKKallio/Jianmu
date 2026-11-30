@@ -9,6 +9,8 @@ on:
     # Separate expressions let delayed runs select the correct DST slot.
     - cron: '0 5 * * *'
     - cron: '0 6 * * *'
+    # Off-hour catch-up if GitHub omits the preferred scheduled event.
+    - cron: '23 7 * * *'
   workflow_dispatch:
     inputs:
       date:
@@ -19,7 +21,7 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: dutch-daily-lesson
+  group: dutch-daily-lesson-${{ github.event_name == 'push' && 'checks' || 'publish' }}
   cancel-in-progress: false
 jobs:
   check-toolchain:
@@ -76,7 +78,7 @@ jobs:
           local = dt.datetime.fromisoformat(os.environ["CREATED_AT"]).astimezone(ZoneInfo("Europe/Amsterdam"))
           date = local.date()
           cron = os.environ["CRON_EXPRESSION"]
-          if cron:
+          if cron and cron != "23 7 * * *":
               expected_utc = dt.datetime.combine(date, dt.time(7), local.tzinfo).astimezone(dt.timezone.utc)
               if int(cron.split()[1]) != expected_utc.hour:
                   raise SystemExit(0)

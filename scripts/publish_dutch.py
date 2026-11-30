@@ -448,30 +448,38 @@ def generate_daily(date, fixture, result):
     source_file = ROOT / f"scripts/lesson-sources/day-{day:03}.json"
     source = json.loads(source_file.read_text()) if source_file.exists() else None
 
+    authored = ROOT / f"scripts/authored-lessons/day-{day:03}.json"
+    prepared = fixture or (authored if authored.is_file() else None)
     issues = []
     report = {}
     for attempt in range(3):
-        data = json.loads(fixture.read_text()) if fixture else generate(date, day, inventory, topics, source, issues)
+        data = json.loads(prepared.read_text()) if prepared else generate(date, day, inventory, topics, source, issues)
         try:
             validate(data, inventory)
             if source:
                 for key in ("dialogue", "reading"):
                     require(key not in source or source[key] == data[key],
                             f"Original assigned {key} was changed")
-            if not fixture:
+            if not prepared:
                 report = audit(data, inventory, topics, source)
                 issues = report["issues"] + report["unresolved_duplicates"]
                 require(report["passed"] is True and not issues, "Editorial audit failed")
         except (ValueError, KeyError, TypeError) as error:
             issues = [str(error), *issues]
-            if attempt == 2 or fixture:
+            if attempt == 2 or prepared:
                 raise ValueError("Could not validate the lesson: " + " | ".join(issues)) from error
         else:
             break
 
+    if fixture:
+        review_status = "使用离线样例，未运行模型复核。"
+    elif prepared:
+        review_status = "使用已编写的课程，发布时完成格式和累计词头检查。"
+    else:
+        review_status = "模型编辑复核无待判定项。"
     summary = (f"Day {day:03} · {data['title_nl']} · {data['level']}\n"
                f"新增词卡 20 张，累计检查 {len(lessons)} 课 / {len(inventory)} 个规范化词头。\n"
-               "精确重复 0；" + ("编辑复核无待判定项。\n" if not fixture else "使用离线样例，未运行模型复核。\n"))
+               f"精确重复 0；{review_status}\n")
     if report:
         summary += f"{report['topic_progression_zh']}\n"
         reviewed = report["intentional_review"]

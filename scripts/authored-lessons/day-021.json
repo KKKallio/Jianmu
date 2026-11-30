@@ -1,0 +1,376 @@
+{
+  "title_nl": "Een jas laten maken",
+  "topic_zh": "修外套与商量加急方案",
+  "topic_en": "Getting a coat fixed and discussing a rush option",
+  "level": "A2",
+  "words": [
+    {
+      "kind": "noun",
+      "nl": "de kleermaker",
+      "en": "tailor"
+    },
+    {
+      "kind": "noun",
+      "nl": "de naad",
+      "en": "seam"
+    },
+    {
+      "kind": "noun",
+      "nl": "de voering",
+      "en": "lining"
+    },
+    {
+      "kind": "noun",
+      "nl": "de rits",
+      "en": "zipper"
+    },
+    {
+      "kind": "noun",
+      "nl": "de schaar",
+      "en": "scissors"
+    },
+    {
+      "kind": "noun",
+      "nl": "de mouw",
+      "en": "sleeve"
+    },
+    {
+      "kind": "noun",
+      "nl": "de knoop",
+      "en": "button"
+    },
+    {
+      "kind": "noun",
+      "nl": "de steek",
+      "en": "stitch"
+    },
+    {
+      "kind": "noun",
+      "nl": "de spoedtoeslag",
+      "en": "rush surcharge"
+    },
+    {
+      "kind": "noun",
+      "nl": "de prijsopgave",
+      "en": "price estimate"
+    },
+    {
+      "kind": "noun",
+      "nl": "de levertijd",
+      "en": "turnaround time"
+    },
+    {
+      "kind": "noun",
+      "nl": "de jaszak",
+      "en": "coat pocket"
+    },
+    {
+      "kind": "noun",
+      "nl": "de stof",
+      "en": "fabric"
+    },
+    {
+      "kind": "noun",
+      "nl": "de wollen jas",
+      "en": "wool coat"
+    },
+    {
+      "kind": "noun",
+      "nl": "de pasvorm",
+      "en": "fit"
+    },
+    {
+      "kind": "verb",
+      "nl": "spelden; speldde; gespeld",
+      "en": "to pin"
+    },
+    {
+      "kind": "verb",
+      "nl": "vastnaaien; naaide vast; vastgenaaid",
+      "en": "to sew on"
+    },
+    {
+      "kind": "verb",
+      "nl": "inkorten; kortte in; ingekort",
+      "en": "to shorten"
+    },
+    {
+      "kind": "verb",
+      "nl": "passen; paste; gepast",
+      "en": "to try on"
+    },
+    {
+      "kind": "verb",
+      "nl": "uitrafelen; rafelde uit; uitgerafeld",
+      "en": "to fray"
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "必要条件",
+      "title_en": "Als … maar",
+      "zh": "用 als … maar 表达最重要的条件，同时说明哪些细节可以接受变化。",
+      "en": "Use als … maar to state the condition that matters while allowing another detail to vary.",
+      "examples": [
+        {
+          "nl": "De kleur mag anders zijn, als de rits maar goed sluit.",
+          "zh": "颜色可以不同，只要拉链能拉好。",
+          "en": "The colour can be different as long as the zipper closes properly."
+        },
+        {
+          "nl": "Een andere dag is prima, als de jas maar vóór zaterdag klaar is.",
+          "zh": "换一天也可以，只要外套在周六前修好。",
+          "en": "Another day is fine as long as the coat is ready before Saturday."
+        }
+      ]
+    },
+    {
+      "title_zh": "同程度比较",
+      "title_en": "Net zo … als",
+      "zh": "用 net zo 加形容词再加 als，表示两个选项在某方面程度相同。",
+      "en": "Use net zo with an adjective and als to say two options are equal in one respect.",
+      "examples": [
+        {
+          "nl": "De grijze rits is net zo stevig als de zwarte.",
+          "zh": "灰色拉链和黑色拉链一样结实。",
+          "en": "The grey zipper is just as sturdy as the black one."
+        },
+        {
+          "nl": "Deze stof is net zo warm als de oude stof.",
+          "zh": "这块布和原来的布一样保暖。",
+          "en": "This fabric is just as warm as the old fabric."
+        }
+      ]
+    }
+  ],
+  "listening_title_nl": "Kan mijn jas vrijdag klaar zijn?",
+  "dialogue": [
+    {
+      "speaker": "Lina",
+      "nl": "De rits van mijn jas gaat steeds open. Ik heb de jas zaterdagochtend nodig. Wat kunt u doen?"
+    },
+    {
+      "speaker": "Kleermaker",
+      "nl": "De rits is versleten. Een zwarte rits moet ik bestellen. Dan is de jas pas maandag klaar."
+    },
+    {
+      "speaker": "Lina",
+      "nl": "Heeft u een rits die u vandaag al kunt gebruiken?"
+    },
+    {
+      "speaker": "Kleermaker",
+      "nl": "Ik heb een grijze rits. Die is net zo stevig als de zwarte. Met spoed kunt u de jas vrijdag vanaf vier uur ophalen."
+    },
+    {
+      "speaker": "Lina",
+      "nl": "Dat past. De kleur mag anders zijn, als de jas vrijdag maar klaar is. Wat kost het met spoed?"
+    },
+    {
+      "speaker": "Kleermaker",
+      "nl": "De nieuwe rits kost achttien euro. Met de spoedtoeslag van zes euro betaalt u vierentwintig euro."
+    },
+    {
+      "speaker": "Lina",
+      "nl": "Prima. Wilt u de losse knoop op de mouw laten zitten? Ik wil vandaag alleen de rits laten maken."
+    },
+    {
+      "speaker": "Kleermaker",
+      "nl": "Dat is goed. Ik noteer: grijze rits, geen werk aan de knoop, vrijdag vanaf vier uur."
+    }
+  ],
+  "speaking": [
+    {
+      "title_zh": "选维修方案",
+      "title_en": "Choose an option",
+      "zh": "你周五要穿这件外套。黑色拉链周一才能换好，灰色拉链周四可取但加收 5 欧元。说出选择、理由和可以接受的变化。",
+      "en": "You need the coat on Friday. A black zipper is ready Monday. A grey one is ready Thursday for €5 extra. Say which you choose, why and what change you can accept.",
+      "example_nl": "Ik kies de grijze rits, want ik heb de jas vrijdag nodig. Vijf euro extra is goed, als ik de jas donderdag maar kan ophalen."
+    },
+    {
+      "title_zh": "确认维修范围",
+      "title_en": "Confirm the scope",
+      "zh": "外套的缝线也有松动，但你今天只想换拉链。礼貌说明维修范围，再确认总价与最早取件时间。",
+      "en": "A seam is loose too. Today you only want the zipper replaced. Explain that politely and check the total and earliest pickup time.",
+      "example_nl": "Ik wil nu alleen de rits laten vervangen. De naad laat ik later maken. Kunt u zeggen hoeveel het in totaal kost en vanaf hoe laat ik de jas kan ophalen?"
+    }
+  ],
+  "reading_title_nl": "Twee mogelijkheden voor uw jas",
+  "reading": [
+    "Beste mevrouw De Wit, de voering zit los bij de linkerzak. We kunnen alleen de naad vastnaaien. Dat kost twaalf euro. De jas is vrijdag na drie uur klaar.",
+    "We kunnen ook de hele zak vervangen. Dat kost twintig euro en duurt tot volgende woensdag. De nieuwe stof is net zo stevig als de oude, maar iets donkerder.",
+    "Laat uiterlijk donderdag om twaalf uur weten welke optie u kiest. Zonder antwoord doen we nog niets. Als u kiest voor de eerste optie, vervangen we de zak niet.",
+    "Met vriendelijke groet, Kledingatelier De Brug"
+  ],
+  "reading_notes": {
+    "zh": "alleen 表示只做指定项目。zonder antwoord 表示如果没有回复。",
+    "en": "Alleen limits the work to the specified item. Zonder antwoord means in the absence of a reply."
+  },
+  "writing": {
+    "title_zh": "回复维修报价",
+    "title_en": "Reply to an estimate",
+    "zh": "你周末要穿这件外套，周五最早 16:30 到店。不想更换整只口袋。用荷兰语写 45–65 个词，选定方案、说明理由、确认价格，并问能否在你到达时取件。",
+    "en": "You need the coat this weekend and can arrive on Friday at 16:30 at the earliest. You do not want the full pocket replaced. Write 45–65 Dutch words choosing an option, giving a reason and checking the price and pickup time.",
+    "example_nl": [
+      "Beste medewerker,",
+      "Ik kies voor het vastnaaien van de naad, omdat ik de jas dit weekend nodig heb. U hoeft de zak niet te vervangen. Begrijp ik goed dat ik in totaal twaalf euro betaal? Vrijdag kan ik pas om halfvijf langskomen. Kan ik de jas dan ophalen?",
+      "Alvast bedankt, Noor de Wit"
+    ]
+  },
+  "knm": {
+    "nl": "Bij een kledingatelier kun je vooraf vragen wat het werk kost en wanneer het klaar is. Het kan handig zijn om de afspraak op papier te krijgen.",
+    "zh": "在荷兰的衣物维修店，可以在同意维修前询问总价和取件时间，并请店家写明要做哪些项目。价格和时间均为模拟情境。",
+    "en": "At a Dutch clothing repair shop, you can ask for the total, pickup time and an itemised description before agreeing. The prices and times here are fictional."
+  },
+  "quizzes": {
+    "grammar": [
+      {
+        "prompt_nl": "De kleur is niet belangrijk, als de rits ___ goed sluit.",
+        "options_nl": [],
+        "correct_index": null,
+        "accepted_nl": [
+          "maar"
+        ],
+        "feedback_zh": "als … maar 引出最重要的条件。",
+        "feedback_en": "Als … maar introduces the condition that matters."
+      },
+      {
+        "prompt_nl": "Welke zin zegt dat de twee stoffen even warm zijn?",
+        "options_nl": [
+          "Deze stof is warmer dan de oude.",
+          "Deze stof is net zo warm als de oude.",
+          "Deze stof is minder warm dan de oude."
+        ],
+        "correct_index": 1,
+        "accepted_nl": [],
+        "feedback_zh": "net zo warm als 表示两者一样保暖。",
+        "feedback_en": "Net zo warm als means the two are equally warm."
+      }
+    ],
+    "listening": [
+      {
+        "prompt_nl": "Waarom kiest Lina de grijze rits?",
+        "options_nl": [
+          "De jas is dan vóór zaterdag klaar.",
+          "De grijze rits is sterker.",
+          "De zwarte rits is te duur."
+        ],
+        "correct_index": 0,
+        "accepted_nl": [],
+        "feedback_zh": "黑色要等到周一，灰色加急周五就能取。",
+        "feedback_en": "The black one takes until Monday. With rush service, the grey one is ready Friday."
+      },
+      {
+        "prompt_nl": "Hoeveel betaalt Lina in totaal?",
+        "options_nl": [
+          "Achttien euro.",
+          "Zes euro.",
+          "Vierentwintig euro."
+        ],
+        "correct_index": 2,
+        "accepted_nl": [],
+        "feedback_zh": "18 欧元加 6 欧元等于 24 欧元。",
+        "feedback_en": "€18 plus €6 equals €24."
+      },
+      {
+        "prompt_nl": "Wat moet de kleermaker met de knoop doen?",
+        "options_nl": [
+          "De knoop vastnaaien.",
+          "De knoop laten zitten.",
+          "De knoop vervangen."
+        ],
+        "correct_index": 1,
+        "accepted_nl": [],
+        "feedback_zh": "Lina 今天只同意更换拉链。",
+        "feedback_en": "Lina only authorises the zipper repair today."
+      }
+    ],
+    "reading": [
+      {
+        "prompt_nl": "Welke optie past als Noor de jas zaterdag nodig heeft?",
+        "options_nl": [
+          "De hele zak vervangen.",
+          "Tot woensdag wachten.",
+          "Alleen de naad vastnaaien."
+        ],
+        "correct_index": 2,
+        "accepted_nl": [],
+        "feedback_zh": "缝好缝线周五即可取件。",
+        "feedback_en": "The seam-only repair is ready on Friday."
+      },
+      {
+        "prompt_nl": "Wat doet het atelier als Noor niet reageert?",
+        "options_nl": [
+          "Het naait meteen de naad vast.",
+          "Het doet nog niets.",
+          "Het vervangt de zak."
+        ],
+        "correct_index": 1,
+        "accepted_nl": [],
+        "feedback_zh": "通知明确说没有回复就不会动工。",
+        "feedback_en": "The message says the atelier will do nothing until she replies."
+      },
+      {
+        "prompt_nl": "Wanneer moet Noor uiterlijk kiezen?",
+        "options_nl": [
+          "Donderdag om twaalf uur.",
+          "Vrijdag om drie uur.",
+          "Woensdag om twaalf uur."
+        ],
+        "correct_index": 0,
+        "accepted_nl": [],
+        "feedback_zh": "最晚周四中午回复。",
+        "feedback_en": "The deadline is midday on Thursday."
+      }
+    ],
+    "knm": [
+      {
+        "prompt_nl": "Je wilt vooraf weten wat het kost. Wat vraag je?",
+        "options_nl": [
+          "Kunt u mij de totale prijs geven?",
+          "Kunt u de jas morgen dragen?",
+          "Kunt u het adres vergeten?"
+        ],
+        "correct_index": 0,
+        "accepted_nl": [],
+        "feedback_zh": "先问清总价。",
+        "feedback_en": "Ask for the total before agreeing."
+      },
+      {
+        "prompt_nl": "Hoe voorkom je verwarring over wat wordt gemaakt?",
+        "options_nl": [
+          "Je betaalt zonder iets te vragen.",
+          "Je vraagt of het atelier het werk kort op papier zet.",
+          "Je laat de jas zonder naam achter."
+        ],
+        "correct_index": 1,
+        "accepted_nl": [],
+        "feedback_zh": "书面写明维修项目便于核对。",
+        "feedback_en": "A written description makes the work easy to check."
+      }
+    ],
+    "review": [
+      {
+        "prompt_nl": "Ik neem de jas mee ___ de rits niet goed sluit. (理由，从句)",
+        "options_nl": [],
+        "correct_index": null,
+        "accepted_nl": [
+          "omdat"
+        ],
+        "feedback_zh": "omdat 引出原因从句，sluit 在末尾。",
+        "feedback_en": "Omdat introduces the reason, with sluit at the end."
+      },
+      {
+        "prompt_nl": "Welke indirecte vraag klopt?",
+        "options_nl": [
+          "Kunt u zeggen hoe laat is de jas klaar?",
+          "Kunt u zeggen hoe laat klaar?",
+          "Kunt u zeggen hoe laat de jas klaar is?"
+        ],
+        "correct_index": 2,
+        "accepted_nl": [],
+        "feedback_zh": "间接问句用从句语序。",
+        "feedback_en": "Use subordinate word order in the indirect question."
+      }
+    ]
+  }
+}
