@@ -370,6 +370,38 @@
         "accepted_nl": [],
         "feedback_zh": "间接问句用从句语序。",
         "feedback_en": "Use subordinate word order in the indirect question."
+      },
+      {
+        "prompt_nl": "Ik heb ___ bon bij me. Kunt u mijn afspraak opzoeken? (没有)",
+        "options_nl": [],
+        "correct_index": null,
+        "accepted_nl": [
+          "geen"
+        ],
+        "feedback_zh": "用 geen 否定不定名词 bon。",
+        "feedback_en": "Use geen to negate the indefinite noun bon."
+      },
+      {
+        "prompt_nl": "U kunt de jas tot en met vrijdag ophalen. Kan dat op vrijdag nog?",
+        "options_nl": [
+          "Ja, vrijdag telt mee.",
+          "Nee, donderdag is de laatste dag.",
+          "Nee, ophalen kan pas zaterdag."
+        ],
+        "correct_index": 0,
+        "accepted_nl": [],
+        "feedback_zh": "tot en met 包含最后一天，所以周五仍可取件。",
+        "feedback_en": "Tot en met includes the last day, so Friday pickup is still possible."
+      },
+      {
+        "prompt_nl": "Als ik vrijdag op tijd klaar ben met werken, ___ ik mijn jas op. (ophalen)",
+        "options_nl": [],
+        "correct_index": null,
+        "accepted_nl": [
+          "haal"
+        ],
+        "feedback_zh": "句首条件从句后用倒装，haal 放在 ik 前，可分前缀 op 放在主句末尾。",
+        "feedback_en": "After the opening condition, haal comes before ik. The separable prefix op goes at the end of the main clause."
       }
     ]
   }
