@@ -64,9 +64,13 @@ jobs:
           import urllib.error
           import urllib.request
 
+          def fail(message):
+              print(f"::error::{message}")
+              raise SystemExit(1)
+
           key = os.getenv("OPENAI_API_KEY")
           if not key:
-              raise SystemExit("Missing repository Actions secret OPENAI_API_KEY")
+              fail("Missing repository Actions secret OPENAI_API_KEY")
           request = urllib.request.Request(
               "https://api.openai.com/v1/models/gpt-4.1-mini",
               headers={"Authorization": "Bearer " + key},
@@ -75,7 +79,9 @@ jobs:
               with urllib.request.urlopen(request, timeout=30) as response:
                   print(f"OpenAI model lookup returned HTTP {response.status}")
           except urllib.error.HTTPError as error:
-              raise SystemExit(f"OpenAI model lookup failed with HTTP {error.code}")
+              fail(f"OpenAI model lookup failed with HTTP {error.code}")
+          except (OSError, TimeoutError):
+              fail("Could not reach the OpenAI API")
           PY
 
   date:
