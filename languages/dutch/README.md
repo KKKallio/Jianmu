@@ -27,5 +27,5 @@ paragraphs, and any writing or speaking intent as plain text fields.
 Complete lessons in `scripts/authored-lessons/day-NNN.json` take priority and
 publish without an OpenAI API call. The workflow still validates them against the
 current course. When the next numbered draft is absent, the workflow generates
-the lesson using `OPENAI_API_KEY`. An additional 07:23 UTC run catches missed
+the lesson using `OPENAI_API_KEY`. An additional 07:23 Europe/Amsterdam run catches missed
 preferred slots, while the Amsterdam date marker prevents double publication.

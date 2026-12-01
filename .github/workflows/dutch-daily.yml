@@ -6,11 +6,11 @@ on:
       - '.github/workflows/dutch-daily.yml'
       - 'scripts/setup_dutch_ci.sh'
   schedule:
-    # Separate expressions let delayed runs select the correct DST slot.
-    - cron: '0 5 * * *'
-    - cron: '0 6 * * *'
-    # Off-hour catch-up if GitHub omits the preferred scheduled event.
+    - cron: '0 7 * * *'
+      timezone: Europe/Amsterdam
+    # Off-hour catch-up if GitHub omits or delays the preferred event.
     - cron: '23 7 * * *'
+      timezone: Europe/Amsterdam
   workflow_dispatch:
     inputs:
       date:
@@ -55,17 +55,39 @@ jobs:
           })().catch(error => { console.error(error); process.exitCode = 1; });
           JS
 
+      - name: Check credentials for unattended lesson generation
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          python - <<'PY'
+          import os
+          import urllib.error
+          import urllib.request
+
+          key = os.getenv("OPENAI_API_KEY")
+          if not key:
+              raise SystemExit("Missing repository Actions secret OPENAI_API_KEY")
+          request = urllib.request.Request(
+              "https://api.openai.com/v1/models/gpt-4.1-mini",
+              headers={"Authorization": "Bearer " + key},
+          )
+          try:
+              with urllib.request.urlopen(request, timeout=30) as response:
+                  print(f"OpenAI model lookup returned HTTP {response.status}")
+          except urllib.error.HTTPError as error:
+              raise SystemExit(f"OpenAI model lookup failed with HTTP {error.code}")
+          PY
+
   date:
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
     outputs:
       date: ${{ steps.date.outputs.date }}
     steps:
-      - name: Select the original run date and Amsterdam 07:00 slot
+      - name: Select the original run date in Amsterdam
         id: date
         env:
           GH_TOKEN: ${{ github.token }}
-          CRON_EXPRESSION: ${{ github.event.schedule }}
           REQUESTED_DATE: ${{ inputs.date }}
         run: |
           created_at=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .created_at)
@@ -77,11 +99,6 @@ jobs:
 
           local = dt.datetime.fromisoformat(os.environ["CREATED_AT"]).astimezone(ZoneInfo("Europe/Amsterdam"))
           date = local.date()
-          cron = os.environ["CRON_EXPRESSION"]
-          if cron and cron != "23 7 * * *":
-              expected_utc = dt.datetime.combine(date, dt.time(7), local.tzinfo).astimezone(dt.timezone.utc)
-              if int(cron.split()[1]) != expected_utc.hour:
-                  raise SystemExit(0)
           if requested := os.environ["REQUESTED_DATE"]:
               date = dt.date.fromisoformat(requested)
               if date > local.date():
