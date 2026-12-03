@@ -1,0 +1,396 @@
+{
+  "title_nl": "Een geschatte meterstand corrigeren",
+  "topic_zh": "核对电表读数与账单",
+  "topic_en": "Checking a meter reading and requesting a bill correction",
+  "level": "A2",
+  "words": [
+    {
+      "kind": "noun",
+      "nl": "de meterstand",
+      "en": "meter reading"
+    },
+    {
+      "kind": "noun",
+      "nl": "de elektriciteitsmeter",
+      "en": "electricity meter"
+    },
+    {
+      "kind": "noun",
+      "nl": "het stroomverbruik",
+      "en": "electricity consumption"
+    },
+    {
+      "kind": "noun",
+      "nl": "de energieleverancier",
+      "en": "energy supplier"
+    },
+    {
+      "kind": "noun",
+      "nl": "de jaarafrekening",
+      "en": "annual statement"
+    },
+    {
+      "kind": "noun",
+      "nl": "de opnameperiode",
+      "en": "meter-reading period"
+    },
+    {
+      "kind": "noun",
+      "nl": "het meternummer",
+      "en": "meter serial number"
+    },
+    {
+      "kind": "noun",
+      "nl": "de beginstand",
+      "en": "initial reading"
+    },
+    {
+      "kind": "noun",
+      "nl": "de eindstand",
+      "en": "final reading"
+    },
+    {
+      "kind": "noun",
+      "nl": "de schatting",
+      "en": "estimate"
+    },
+    {
+      "kind": "noun",
+      "nl": "het tarief",
+      "en": "rate"
+    },
+    {
+      "kind": "noun",
+      "nl": "de kilowattuur",
+      "en": "kilowatt-hour"
+    },
+    {
+      "kind": "noun",
+      "nl": "de meeteenheid",
+      "en": "unit of measurement"
+    },
+    {
+      "kind": "noun",
+      "nl": "de meetfout",
+      "en": "measurement error"
+    },
+    {
+      "kind": "noun",
+      "nl": "de correctie",
+      "en": "correction"
+    },
+    {
+      "kind": "noun",
+      "nl": "het voorschot",
+      "en": "advance payment"
+    },
+    {
+      "kind": "verb",
+      "nl": "aflezen; las af; afgelezen",
+      "en": "to read off a display"
+    },
+    {
+      "kind": "verb",
+      "nl": "schatten; schatte; geschat",
+      "en": "to estimate"
+    },
+    {
+      "kind": "verb",
+      "nl": "corrigeren; corrigeerde; gecorrigeerd",
+      "en": "to correct"
+    },
+    {
+      "kind": "verb",
+      "nl": "bijvoegen; voegde bij; bijgevoegd",
+      "en": "to attach"
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "标明信息来源",
+      "title_en": "Volgens",
+      "zh": "用 volgens 加来源说明数字出自哪里，可把账单上的估算和自己的观察分开。",
+      "en": "Use volgens plus a source to distinguish figures on the bill from your own observations.",
+      "examples": [
+        {
+          "nl": "Volgens de jaarafrekening was de eindstand 3.480 kWh.",
+          "zh": "按年度账单，期末读数是 3480 千瓦时。",
+          "en": "According to the annual statement, the final reading was 3,480 kWh."
+        },
+        {
+          "nl": "Volgens de foto was de stand op 30 november 3.280 kWh.",
+          "zh": "照片显示，11 月 30 日的读数是 3280 千瓦时。",
+          "en": "According to the photo, the reading on 30 November was 3,280 kWh."
+        }
+      ]
+    },
+    {
+      "title_zh": "比较与差值",
+      "title_en": "Hoger dan / verschil",
+      "zh": "用 hoger dan 或 lager dan 指明比较方向，随后用 het verschil is 说明相差多少。",
+      "en": "Use hoger dan or lager dan to show which figure is higher or lower, then use het verschil is to give the difference.",
+      "examples": [
+        {
+          "nl": "De geschatte stand is hoger dan de werkelijke stand.",
+          "zh": "估算读数高于实际读数。",
+          "en": "The estimated reading is higher than the actual reading."
+        },
+        {
+          "nl": "Het verschil tussen 3.480 en 3.280 is 200 kWh.",
+          "zh": "3480 与 3280 相差 200 千瓦时。",
+          "en": "The difference between 3,480 and 3,280 is 200 kWh."
+        }
+      ]
+    }
+  ],
+  "listening_title_nl": "Klopt de eindstand op mijn rekening?",
+  "dialogue": [
+    {
+      "speaker": "Noor",
+      "nl": "Op mijn jaarafrekening staat bij 30 november een eindstand van 3.480 kWh. Is dat een schatting?"
+    },
+    {
+      "speaker": "Medewerker",
+      "nl": "Ja, bij dat getal staat geschat. We hadden voor die datum geen stand ontvangen."
+    },
+    {
+      "speaker": "Noor",
+      "nl": "Ik heb op 30 november een foto gemaakt. Op de meter staat 3.280 kWh."
+    },
+    {
+      "speaker": "Medewerker",
+      "nl": "Dan is het verschil 200 kWh. Staat het meternummer ook op de foto?"
+    },
+    {
+      "speaker": "Noor",
+      "nl": "Ja. De laatste vier cijfers zijn 7316. Dat nummer staat ook op de rekening."
+    },
+    {
+      "speaker": "Medewerker",
+      "nl": "Stuur de foto via het contactformulier en vermeld de datum en het rekeningnummer van deze jaarafrekening."
+    },
+    {
+      "speaker": "Noor",
+      "nl": "Bedoelt u het nummer van de jaarafrekening, niet mijn bankrekeningnummer?"
+    },
+    {
+      "speaker": "Medewerker",
+      "nl": "Precies, het nummer bovenaan de jaarafrekening. Dan vergelijken we de foto met onze gegevens."
+    }
+  ],
+  "speaking": [
+    {
+      "title_zh": "说明差异",
+      "title_en": "Explain the discrepancy",
+      "zh": "账单把同一天的读数估为 3480，你的照片显示 3280。打电话说明两个数字和日期、说出差值并问如何提交照片。",
+      "en": "The bill estimates 3,480 for a date when your photo shows 3,280. Call, give both readings and the date, state the difference, and ask how to submit the photo.",
+      "example_nl": "Volgens de rekening was de stand op 30 november 3.480 kWh. Op mijn foto staat 3.280. Het verschil is 200 kWh. Hoe kan ik de foto meesturen?"
+    },
+    {
+      "title_zh": "确认要提交的信息",
+      "title_en": "Confirm what to send",
+      "zh": "客服请你提供账单编号、读数日期和照片。复述三项，并确认是否还要提供电表编号。",
+      "en": "The representative asks for the statement number, reading date, and photo. Repeat these three items and check whether the meter number is also needed.",
+      "example_nl": "Ik stuur het nummer van de jaarafrekening, de datum en een foto van de meter. Klopt dat? Moet ik het meternummer ook apart vermelden?"
+    }
+  ],
+  "reading_title_nl": "Overzicht van uw meterstanden",
+  "reading": [
+    "Voorbeeld van Energie Noord. Periode: 1 december tot en met 30 november. Beginstand: 2.900 kWh, door u doorgegeven op 1 december. Eindstand: 3.480 kWh, geschat voor 30 november. Verbruik volgens dit overzicht: 580 kWh.",
+    "Denkt u dat de eindstand niet klopt? Vergelijk de datum van de schatting met de datum waarop u de stand hebt afgelezen. Voeg zo mogelijk een foto van die datum toe waarop de stand en het meternummer te zien zijn.",
+    "Een foto van een latere datum kunt u ook meesturen. Schrijf erbij op welke dag u de foto maakte. Dan weten we dat het getal bij een andere datum hoort.",
+    "Vermeld het nummer van uw jaarafrekening: EN-4058. Na ontvangst bekijken we uw melding. U krijgt eerst een ontvangstbericht."
+  ],
+  "reading_notes": {
+    "zh": "bij een datum horen 表示某个数字对应某天。ontvangstbericht 只表示对方已收到材料。",
+    "en": "Bij een datum horen means a figure applies to a particular date. An ontvangstbericht confirms that the materials were received."
+  },
+  "writing": {
+    "title_zh": "写信请求复核",
+    "title_en": "Write a correction request",
+    "zh": "账单 EN-4058 的 11 月 30 日估算读数是 3480，你同一天拍的照片显示 3280。用 45–65 个荷兰语词说明差异、附上照片，并请求复核账单。",
+    "en": "Statement EN-4058 estimates 3,480 for 30 November, but your photo from that day shows 3,280. Write 45–65 Dutch words explaining the difference, attaching the photo, and asking for the bill to be reviewed.",
+    "example_nl": [
+      "Beste medewerker,",
+      "Volgens jaarafrekening EN-4058 was de eindstand op 30 november 3.480 kWh. Op mijn foto van dezelfde dag staat 3.280 kWh. Het verschil is 200 kWh. Ik voeg de foto van de meter bij. Kunt u de stand controleren en mij laten weten of u de jaarafrekening kunt corrigeren?",
+      "Met vriendelijke groet, Noor"
+    ]
+  },
+  "knm": {
+    "nl": "Bij een vraag over je energierekening kun je je eigen gegevens vergelijken met de rekening en contact opnemen met de leverancier.",
+    "zh": "如果对能源账单有疑问，可以先核对读数日期、单位和电表编号，再通过供应商公布的客服渠道询问。这是模拟账单。",
+    "en": "If you have a question about an energy bill, compare the reading dates, units and meter number first, then use the supplier’s published contact channel. This is a fictional bill."
+  },
+  "quizzes": {
+    "grammar": [
+      {
+        "prompt_nl": "___ de foto was de stand op 30 november 3.280 kWh. (根据)",
+        "options_nl": [],
+        "correct_index": null,
+        "accepted_nl": [
+          "volgens"
+        ],
+        "feedback_zh": "volgens 用来引出信息来源。",
+        "feedback_en": "Volgens introduces the source of the information."
+      },
+      {
+        "prompt_nl": "Welke zin klopt als de schatting 3.480 is en de foto 3.280 toont?",
+        "options_nl": [
+          "De schatting is lager dan de stand op de foto.",
+          "De schatting is hoger dan de stand op de foto.",
+          "Beide standen zijn gelijk."
+        ],
+        "correct_index": 1,
+        "accepted_nl": [],
+        "feedback_zh": "3480 大于 3280，所以用 hoger dan。",
+        "feedback_en": "3,480 is greater than 3,280, so use hoger dan."
+      }
+    ],
+    "listening": [
+      {
+        "prompt_nl": "Waarom staat er een geschatte stand op de jaarafrekening?",
+        "options_nl": [
+          "De leverancier had voor die datum geen stand ontvangen.",
+          "Noor had het verkeerde meternummer gegeven.",
+          "De foto was niet scherp."
+        ],
+        "correct_index": 0,
+        "accepted_nl": [],
+        "feedback_zh": "客服说当时没有收到该日期的读数。",
+        "feedback_en": "The representative says no reading was received for that date."
+      },
+      {
+        "prompt_nl": "Welke gegevens maken de foto hier goed vergelijkbaar?",
+        "options_nl": [
+          "Een andere datum en een ander meternummer.",
+          "De naam van Noor en haar bankrekeningnummer.",
+          "Dezelfde datum en hetzelfde meternummer."
+        ],
+        "correct_index": 2,
+        "accepted_nl": [],
+        "feedback_zh": "照片拍于 11 月 30 日，电表编号也与账单一致。",
+        "feedback_en": "The photo is from 30 November and its meter number matches the bill."
+      },
+      {
+        "prompt_nl": "Welk nummer moet Noor vermelden bij haar bericht?",
+        "options_nl": [
+          "Het nummer van haar bankrekening.",
+          "Het nummer bovenaan haar jaarafrekening.",
+          "Alleen de laatste vier cijfers van de meter."
+        ],
+        "correct_index": 1,
+        "accepted_nl": [],
+        "feedback_zh": "客服确认需要年度账单顶部的编号。",
+        "feedback_en": "The representative confirms that the number at the top of the statement is needed."
+      }
+    ],
+    "reading": [
+      {
+        "prompt_nl": "Welke stand is volgens het overzicht geschat?",
+        "options_nl": [
+          "De beginstand op 1 december.",
+          "De eindstand op 30 november.",
+          "Geen van beide standen."
+        ],
+        "correct_index": 1,
+        "accepted_nl": [],
+        "feedback_zh": "账单把 3480 标为 11 月 30 日的估算读数。",
+        "feedback_en": "The statement labels 3,480 as the estimate for 30 November."
+      },
+      {
+        "prompt_nl": "Je foto is van 2 december. Wat moet je erbij schrijven?",
+        "options_nl": [
+          "Dat de foto op 2 december is gemaakt.",
+          "Dat de foto zeker op 30 november is gemaakt.",
+          "Dat de beginstand ontbreekt."
+        ],
+        "correct_index": 0,
+        "accepted_nl": [],
+        "feedback_zh": "通知要求写明实际拍照日期。",
+        "feedback_en": "The notice asks for the actual date of the photo."
+      }
+    ],
+    "knm": [
+      {
+        "prompt_nl": "Het nummer op de foto is anders dan het nummer op de rekening. Wat doe je eerst?",
+        "options_nl": [
+          "Je geeft het getal meteen door als definitieve stand.",
+          "Je haalt de foto weg en verandert zelf de rekening.",
+          "Je vraagt de leverancier welk meternummer bij het adres hoort."
+        ],
+        "correct_index": 2,
+        "accepted_nl": [],
+        "feedback_zh": "先弄清是否核对了同一块电表。",
+        "feedback_en": "First check whether the reading belongs to the same meter."
+      },
+      {
+        "prompt_nl": "Je krijgt alleen een ontvangstbericht. Wat weet je zeker?",
+        "options_nl": [
+          "De leverancier heeft je bericht ontvangen.",
+          "De rekening is al aangepast.",
+          "Je krijgt zeker geld terug."
+        ],
+        "correct_index": 0,
+        "accepted_nl": [],
+        "feedback_zh": "收件确认只说明材料已收到。",
+        "feedback_en": "An acknowledgement only confirms receipt."
+      }
+    ],
+    "review": [
+      {
+        "prompt_nl": "Ik stuur de foto mee ___ de stand op de rekening niet klopt. (理由，从句)",
+        "options_nl": [],
+        "correct_index": null,
+        "accepted_nl": [
+          "omdat"
+        ],
+        "feedback_zh": "omdat 引出原因从句。",
+        "feedback_en": "Omdat introduces the reason."
+      },
+      {
+        "prompt_nl": "Welke indirecte vraag is correct?",
+        "options_nl": [
+          "Kunt u zeggen wanneer krijg ik antwoord?",
+          "Kunt u zeggen wanneer ik antwoord krijg?",
+          "Kunt u zeggen wanneer krijg antwoord ik?"
+        ],
+        "correct_index": 1,
+        "accepted_nl": [],
+        "feedback_zh": "间接问句用从句语序，krijg 在末尾。",
+        "feedback_en": "An indirect question uses subordinate word order, with krijg at the end."
+      },
+      {
+        "prompt_nl": "Als ik de goede foto vind, ___ ik die bij. (bijvoegen)",
+        "options_nl": [],
+        "correct_index": null,
+        "accepted_nl": [
+          "voeg"
+        ],
+        "feedback_zh": "条件从句置前，主句倒装，可分前缀 bij 放句末。",
+        "feedback_en": "After the opening condition, invert the main clause and put bij at the end."
+      },
+      {
+        "prompt_nl": "De termijn loopt tot en met vrijdag. Kan ik vrijdag nog reageren?",
+        "options_nl": [
+          "Ja, vrijdag telt mee.",
+          "Nee, vrijdag telt niet mee.",
+          "Pas vanaf zaterdag."
+        ],
+        "correct_index": 0,
+        "accepted_nl": [],
+        "feedback_zh": "tot en met 包含最后一天。",
+        "feedback_en": "Tot en met includes the last day."
+      },
+      {
+        "prompt_nl": "Ik heb ___ foto van 30 november. (没有)",
+        "options_nl": [],
+        "correct_index": null,
+        "accepted_nl": [
+          "geen"
+        ],
+        "feedback_zh": "geen 否定不定名词 foto。",
+        "feedback_en": "Geen negates the indefinite noun foto."
+      }
+    ]
+  }
+}
