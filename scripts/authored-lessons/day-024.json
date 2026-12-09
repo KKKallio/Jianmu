@@ -1,0 +1,395 @@
+{
+  "title_nl": "Iemand anders haalt mijn kind op",
+  "topic_zh": "安排他人代接孩子",
+  "topic_en": "Arranging for someone else to collect your child",
+  "level": "A2",
+  "words": [
+    {
+      "kind": "noun",
+      "nl": "de buitenschoolse opvang",
+      "en": "after-school care"
+    },
+    {
+      "kind": "noun",
+      "nl": "de opvanglocatie",
+      "en": "childcare site"
+    },
+    {
+      "kind": "noun",
+      "nl": "de pedagogisch medewerker",
+      "en": "childcare practitioner"
+    },
+    {
+      "kind": "noun",
+      "nl": "de ouder",
+      "en": "parent"
+    },
+    {
+      "kind": "noun",
+      "nl": "de verzorger",
+      "en": "caregiver"
+    },
+    {
+      "kind": "noun",
+      "nl": "de groepsleider",
+      "en": "group supervisor"
+    },
+    {
+      "kind": "noun",
+      "nl": "het noodcontact",
+      "en": "emergency contact"
+    },
+    {
+      "kind": "noun",
+      "nl": "het kindercentrum",
+      "en": "childcare centre"
+    },
+    {
+      "kind": "noun",
+      "nl": "het ophaalmoment",
+      "en": "pickup time"
+    },
+    {
+      "kind": "noun",
+      "nl": "de ophaalregeling",
+      "en": "pickup arrangement"
+    },
+    {
+      "kind": "noun",
+      "nl": "de opa",
+      "en": "grandfather"
+    },
+    {
+      "kind": "noun",
+      "nl": "de groepsruimte",
+      "en": "group room"
+    },
+    {
+      "kind": "noun",
+      "nl": "de ouderapp",
+      "en": "parent communication app"
+    },
+    {
+      "kind": "noun",
+      "nl": "de bereikbaarheid",
+      "en": "reachability"
+    },
+    {
+      "kind": "noun",
+      "nl": "de toestemmingsvraag",
+      "en": "request for permission"
+    },
+    {
+      "kind": "other",
+      "nl": "bereikbaar",
+      "en": "reachable"
+    },
+    {
+      "kind": "verb",
+      "nl": "toestemmen; stemde toe; toegestemd",
+      "en": "to give written permission"
+    },
+    {
+      "kind": "verb",
+      "nl": "inspringen; sprong in; ingesprongen",
+      "en": "to step in"
+    },
+    {
+      "kind": "verb",
+      "nl": "afstemmen; stemde af; afgestemd",
+      "en": "to coordinate"
+    },
+    {
+      "kind": "verb",
+      "nl": "langskomen; kwam langs; langsgekomen",
+      "en": "to come by"
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "例外条件",
+      "title_en": "Tenzij",
+      "zh": "tenzij 表示“除非”。先说明默认安排，再给出会使安排改变的例外。",
+      "en": "Tenzij means unless. State the default plan first, then the exception that would change it.",
+      "examples": [
+        {
+          "nl": "Mijn zus haalt Mila op, tenzij ze moet overwerken.",
+          "zh": "我姐姐去接 Mila，除非她得加班。",
+          "en": "My sister will collect Mila unless she has to work late."
+        },
+        {
+          "nl": "We gebruiken de hoofdingang, tenzij die dicht is.",
+          "zh": "我们走正门，除非正门关了。",
+          "en": "We use the main entrance unless it is closed."
+        }
+      ]
+    },
+    {
+      "title_zh": "给出备用安排",
+      "title_en": "Anders + inversie",
+      "zh": "anders 放在句首，表示“否则”。在主句中，变位动词紧跟在 anders 后面，主语放在动词后。",
+      "en": "Start with anders to mean otherwise. In the main clause the finite verb comes next, before the subject.",
+      "examples": [
+        {
+          "nl": "Bel vóór vier uur. Anders leest de groep je bericht misschien te laat.",
+          "zh": "四点前打电话，否则小组工作人员可能太晚才看到消息。",
+          "en": "Call before four. Otherwise the team may read your message too late."
+        },
+        {
+          "nl": "Ik vraag eerst mijn zus. Anders bel ik mijn vader.",
+          "zh": "我先问我姐姐，不行的话就打电话给我爸爸。",
+          "en": "I’ll ask my sister first. Otherwise I’ll call my father."
+        }
+      ]
+    }
+  ],
+  "listening_title_nl": "Wie haalt Mila vandaag op?",
+  "dialogue": [
+    {
+      "speaker": "Sana",
+      "nl": "Ik moet vandaag tot zes uur werken. Mijn zus Farah kan Mila om halfzes bij jullie ophalen. Kan dat?"
+    },
+    {
+      "speaker": "Medewerker",
+      "nl": "Ja. Zet vóór vier uur in de ouderapp wie er komt en hoe laat. Dan kunnen we het met de groep afstemmen."
+    },
+    {
+      "speaker": "Sana",
+      "nl": "Farah komt om halfzes, tenzij ze moet overwerken. Ze weet het om drie uur zeker."
+    },
+    {
+      "speaker": "Medewerker",
+      "nl": "Wacht dan tot drie uur met het bericht. Geef alleen de persoon door die echt komt."
+    },
+    {
+      "speaker": "Sana",
+      "nl": "Als Farah niet kan, komt Mila’s opa om kwart voor zes. Is de hoofdingang dan nog open?"
+    },
+    {
+      "speaker": "Medewerker",
+      "nl": "Ja, tot zes uur. Kan niemand op tijd komen? Bel ons dan vóór halfzes, dan kijken we samen wat er mogelijk is."
+    },
+    {
+      "speaker": "Sana",
+      "nl": "Dus om drie uur zet ik de definitieve naam en tijd in de app. Als niemand op tijd kan komen, bel ik vóór halfzes."
+    },
+    {
+      "speaker": "Medewerker",
+      "nl": "Precies. Zorg dat je telefoon aanstaat, voor het geval we een vraag hebben."
+    }
+  ],
+  "speaking": [
+    {
+      "title_zh": "说明方案和例外",
+      "title_en": "Explain the plan and exception",
+      "zh": "外公通常 17:15 去接孩子，但他可能不能及时回来。若不行，你姐姐能在 17:30 去。给托管点说明默认方案和例外。",
+      "en": "Grandad usually collects the child at 17:15, but he might be back late. Your sister can go at 17:30 if needed. Tell the childcare team the default plan and the exception.",
+      "example_nl": "Opa komt om kwart over vijf, tenzij hij niet op tijd terug is. In dat geval haalt mijn zus haar om halfzes op. Ik laat u vanmiddag weten wie er komt."
+    },
+    {
+      "title_zh": "确认通知方式",
+      "title_en": "Confirm how to notify the team",
+      "zh": "你到 16:15 才能确定谁去接，应用的截止时间是 16:00。打电话说明冲突，问如何更新姓名，并确认接孩子的入口。",
+      "en": "You won’t know who is collecting until 16:15, but the app deadline is 16:00. Call to explain, ask how to update the name, and confirm which entrance to use.",
+      "example_nl": "Ik weet pas om kwart over vier wie er komt. Dan kan ik het niet meer op tijd in de app zetten. Kan ik de naam telefonisch doorgeven? Bij welke ingang moeten we zijn?"
+    }
+  ],
+  "reading_title_nl": "Een andere ophaler op woensdag",
+  "reading": [
+    "Bericht van kindercentrum De Linde. Woensdag is de hoofdingang na vijf uur dicht. Wie later komt, gebruikt de zijdeur aan het speelplein. De opvang sluit om zes uur.",
+    "Haalt iemand anders uw kind op? Geef in deze oefensituatie vóór vier uur de naam en ophaaltijd door via de ouderapp. Verandert de naam na vier uur, bel dan de locatie. Het team leest de app na vier uur niet altijd meteen.",
+    "Een ophaaltijd na zes uur is in dit voorbeeld niet mogelijk. Bel ons vóór halfzes als niemand op tijd kan komen. We bespreken dan met u wat u kunt regelen. Houd uw telefoon aan tot uw kind is opgehaald."
+  ],
+  "reading_notes": {
+    "zh": "zijdeur aan het speelplein 指操场那一侧的侧门。na vijf uur 指五点之后。",
+    "en": "Zijdeur aan het speelplein means the side door by the playground. Na vijf uur means after five."
+  },
+  "writing": {
+    "title_zh": "发送代接消息",
+    "title_en": "Send a pickup update",
+    "zh": "现在是周三 15:30。你姐姐 Farah 会于 17:30 接 Mila。写 45–65 个荷兰语词，说明谁去接、为何临时变更、入口和时间，再说明有变动时如何联系托管点。",
+    "en": "It is 15:30 on Wednesday. Your sister Farah will collect Mila at 17:30. Write 45–65 Dutch words giving the name, reason for the change, entrance and time, and explaining how you will contact the team if the plan changes.",
+    "example_nl": [
+      "Beste medewerkers,",
+      "Mijn zus Farah haalt Mila vandaag om halfzes op, omdat ik tot zes uur moet werken. Ze gebruikt de zijdeur aan het speelplein. Als de naam na vier uur verandert, bel ik de locatie meteen. Kunt u bevestigen dat u dit bericht hebt gelezen? Ik ben bereikbaar op mijn telefoon.",
+      "Met vriendelijke groet, Sana"
+    ]
+  },
+  "knm": {
+    "nl": "Buitenschoolse opvang is opvang voor schoolgaande kinderen buiten schooltijd. Vraag bij je eigen opvang hoe je een wijziging doorgeeft.",
+    "zh": "BSO 指学龄儿童在上课时间之外的托管。不同机构的代接安排可能不同，可以询问自己的托管点。课中的时间和流程均为模拟。",
+    "en": "BSO is care for school-age children outside school hours. Ask your own provider how to report a pickup change. Times and procedures in this lesson are fictional."
+  },
+  "quizzes": {
+    "grammar": [
+      {
+        "prompt_nl": "Mijn zus haalt Mila op, ___ ze moet overwerken. (除非)",
+        "options_nl": [],
+        "correct_index": null,
+        "accepted_nl": [
+          "tenzij"
+        ],
+        "feedback_zh": "tenzij 引出会让计划改变的例外。",
+        "feedback_en": "Tenzij introduces the exception that would change the plan."
+      },
+      {
+        "prompt_nl": "Welke zin gebruikt de juiste volgorde?",
+        "options_nl": [
+          "Anders ik bel de opvang.",
+          "Anders de opvang ik bel.",
+          "Anders bel ik de opvang."
+        ],
+        "correct_index": 2,
+        "accepted_nl": [],
+        "feedback_zh": "anders 位于主句句首时，变位动词 bel 在主语 ik 前。",
+        "feedback_en": "After anders at the start of a main clause, bel goes before ik."
+      }
+    ],
+    "listening": [
+      {
+        "prompt_nl": "Wanneer weet Farah of ze Mila kan ophalen?",
+        "options_nl": [
+          "Om halfzes.",
+          "Om drie uur.",
+          "Om kwart voor zes."
+        ],
+        "correct_index": 1,
+        "accepted_nl": [],
+        "feedback_zh": "Farah 三点能确定是否加班。",
+        "feedback_en": "Farah knows at three whether she has to work late."
+      },
+      {
+        "prompt_nl": "Wat zet Sana om drie uur in de app?",
+        "options_nl": [
+          "De definitieve naam en ophaaltijd.",
+          "Alle mogelijke namen zonder tijd.",
+          "Alleen haar eigen werkrooster."
+        ],
+        "correct_index": 0,
+        "accepted_nl": [],
+        "feedback_zh": "托管点要求的是最终接孩子的人和时间。",
+        "feedback_en": "The provider asks for the confirmed name and pickup time."
+      },
+      {
+        "prompt_nl": "Wat doet Sana als niemand op tijd kan komen?",
+        "options_nl": [
+          "Ze wacht tot de opvang dicht is.",
+          "Ze stuurt om zes uur een appbericht.",
+          "Ze belt vóór halfzes."
+        ],
+        "correct_index": 2,
+        "accepted_nl": [],
+        "feedback_zh": "客服建议最迟在 17:30 前打电话。",
+        "feedback_en": "The team asks her to call before 17:30."
+      }
+    ],
+    "reading": [
+      {
+        "prompt_nl": "Farah komt woensdag om halfzes. Waar moet ze zijn?",
+        "options_nl": [
+          "Bij de zijdeur aan het speelplein.",
+          "Bij de hoofdingang.",
+          "Bij de ingang van de school."
+        ],
+        "correct_index": 0,
+        "accepted_nl": [],
+        "feedback_zh": "周三五点后正门关闭，要走操场一侧的侧门。",
+        "feedback_en": "After five on Wednesday, use the side door by the playground."
+      },
+      {
+        "prompt_nl": "Om kwart over vier verandert de naam. Wat doe je?",
+        "options_nl": [
+          "Je wacht tot de volgende dag.",
+          "Je belt de locatie.",
+          "Je gebruikt alleen de ouderapp."
+        ],
+        "correct_index": 1,
+        "accepted_nl": [],
+        "feedback_zh": "通知要求四点后更改姓名需打电话。",
+        "feedback_en": "The notice says to call if the name changes after four."
+      }
+    ],
+    "knm": [
+      {
+        "prompt_nl": "Je kind gaat voor het eerst naar de BSO. Waar vraag je naar de eigen ophaalafspraken?",
+        "options_nl": [
+          "Bij je energieleverancier.",
+          "Bij de bibliotheek.",
+          "Bij je eigen opvanglocatie."
+        ],
+        "correct_index": 2,
+        "accepted_nl": [],
+        "feedback_zh": "直接向孩子所在的托管点询问。",
+        "feedback_en": "Ask the childcare site your child attends."
+      },
+      {
+        "prompt_nl": "De opvang vraagt om een naam, maar je weet nog niet wie komt. Wat is verstandig?",
+        "options_nl": [
+          "Je vraagt hoe je de naam later kunt doorgeven.",
+          "Je geeft zomaar een naam.",
+          "Je gaat ervan uit dat ze het al weten."
+        ],
+        "correct_index": 0,
+        "accepted_nl": [],
+        "feedback_zh": "先确认怎样补交最终人选。",
+        "feedback_en": "Ask how to give the confirmed name later."
+      }
+    ],
+    "review": [
+      {
+        "prompt_nl": "Ik bel de opvang, ___ Farah later komt. (因为，从句)",
+        "options_nl": [],
+        "correct_index": null,
+        "accepted_nl": [
+          "omdat"
+        ],
+        "feedback_zh": "omdat 引出原因，komt 放在从句末尾。",
+        "feedback_en": "Omdat introduces a reason, with komt at the end."
+      },
+      {
+        "prompt_nl": "Welke indirecte vraag klopt?",
+        "options_nl": [
+          "Kunt u zeggen waar is de zijdeur?",
+          "Kunt u zeggen waar de zijdeur is?",
+          "Kunt u zeggen waar is?"
+        ],
+        "correct_index": 1,
+        "accepted_nl": [],
+        "feedback_zh": "间接问句里主语在变位动词之前。",
+        "feedback_en": "In an indirect question, the subject comes before the finite verb."
+      },
+      {
+        "prompt_nl": "Als mijn zus op tijd is, ___ ze Mila op. (ophalen)",
+        "options_nl": [],
+        "correct_index": null,
+        "accepted_nl": [
+          "haalt"
+        ],
+        "feedback_zh": "条件从句在前，主句用倒装，op 留在句末。",
+        "feedback_en": "An opening condition triggers inversion. The particle op goes at the end."
+      },
+      {
+        "prompt_nl": "Volgens de ouderapp sluit de opvang om zes uur. Wat lees je daar?",
+        "options_nl": [
+          "De opvang sluit om zeven uur.",
+          "De sluitingstijd staat er niet.",
+          "De opvang sluit om zes uur."
+        ],
+        "correct_index": 2,
+        "accepted_nl": [],
+        "feedback_zh": "volgens 表示信息来源是家长应用。",
+        "feedback_en": "Volgens identifies the parent app as the source."
+      },
+      {
+        "prompt_nl": "Ik heb ___ naam doorgegeven. (没有)",
+        "options_nl": [],
+        "correct_index": null,
+        "accepted_nl": [
+          "geen"
+        ],
+        "feedback_zh": "geen 用来否定不定名词 naam。",
+        "feedback_en": "Geen negates the indefinite noun naam."
+      }
+    ]
+  }
+}
