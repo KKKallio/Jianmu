@@ -16,13 +16,6 @@ the lesson, catalog, navigation and covers to `main`. A push with those files
 triggers the [GitHub Pages deployment](../../.github/workflows/pages.yml).
 There is no daily schedule.
 
-The [on-demand publishing workflow](../../.github/workflows/dutch-daily.yml)
-is also available for explicitly requested GitHub Actions runs. A complete
-lesson in `scripts/authored-lessons/day-NNN.json` can be published without an
-OpenAI API call. If no complete draft is available, workflow-based generation
-uses the repository's `OPENAI_API_KEY` secret. A retry for an already published
-Amsterdam date reuses the existing lesson.
-
 For partial source material, use `scripts/lesson-sources/day-NNN.json`.
 Provide `dialogue` as an array of objects with `speaker` and `nl`, `reading`
 as an array of Dutch paragraphs, and speaking or writing intent as plain text.

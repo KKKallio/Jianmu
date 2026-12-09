@@ -10,12 +10,6 @@ on:
       - "modules/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
-  workflow_call:
-    inputs:
-      ref:
-        description: Exact published commit to deploy
-        required: true
-        type: string
 
 permissions:
   contents: read
@@ -35,7 +29,6 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          ref: ${{ inputs.ref || github.sha }}
           persist-credentials: false
       - name: Configure Pages
         uses: actions/configure-pages@v5
