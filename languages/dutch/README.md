@@ -8,24 +8,21 @@ Each lesson is standalone HTML. Quiz answers and activity progress are stored in
 
 Jianmu is a learning world tree: languages and subjects form branches, lessons form leaves.
 
-## Daily publication
+## On-demand publication
 
-The [daily publication workflow](../../.github/workflows/dutch-daily.yml) targets 07:00
-Europe/Amsterdam. GitHub can delay scheduled runs. It uses the repository Actions secret
-`OPENAI_API_KEY` and the current [Jianmu skill](../../skills/jianmu/SKILL.md).
-Lessons, the catalog, and both covers are committed to `main` together. The workflow
-then deploys GitHub Pages and verifies the public lesson, navigation, and PNG. See the
-Actions run summary for the lesson link, vocabulary audit, and deployment result.
+Ask Codex in the Jianmu project to create a Dutch lesson. Codex follows the
+[Jianmu skill](../../skills/jianmu/SKILL.md), validates the lesson, and pushes
+the lesson, catalog, navigation and covers to `main`. A push with those files
+triggers the [GitHub Pages deployment](../../.github/workflows/pages.yml).
+There is no daily schedule.
 
-To retry, rerun the failed workflow or use **Run workflow** on `main` with the original
-Amsterdam date. If that date already has a lesson, the workflow reuses it and verifies
-deployment without generating another. To supply original lesson material, add
-`scripts/lesson-sources/day-NNN.json` before the scheduled run. Provide `dialogue`
-as an array of objects with `speaker` and `nl`, `reading` as an array of Dutch
-paragraphs, and any writing or speaking intent as plain text fields.
+The [on-demand publishing workflow](../../.github/workflows/dutch-daily.yml)
+is also available for explicitly requested GitHub Actions runs. A complete
+lesson in `scripts/authored-lessons/day-NNN.json` can be published without an
+OpenAI API call. If no complete draft is available, workflow-based generation
+uses the repository's `OPENAI_API_KEY` secret. A retry for an already published
+Amsterdam date reuses the existing lesson.
 
-Complete lessons in `scripts/authored-lessons/day-NNN.json` take priority and
-publish without an OpenAI API call. The workflow still validates them against the
-current course. When the next numbered draft is absent, the workflow generates
-the lesson using `OPENAI_API_KEY`. An additional 07:23 Europe/Amsterdam run catches missed
-preferred slots, while the Amsterdam date marker prevents double publication.
+For partial source material, use `scripts/lesson-sources/day-NNN.json`.
+Provide `dialogue` as an array of objects with `speaker` and `nl`, `reading`
+as an array of Dutch paragraphs, and speaking or writing intent as plain text.
