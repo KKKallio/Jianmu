@@ -1,0 +1,395 @@
+{
+  "title_nl": "Een passende sportgroep kiezen",
+  "topic_zh": "选择合适的社区运动班",
+  "topic_en": "Choosing a local sports group and arranging a trial session",
+  "level": "A2",
+  "words": [
+    {
+      "kind": "noun",
+      "nl": "de sportvereniging",
+      "en": "sports club"
+    },
+    {
+      "kind": "noun",
+      "nl": "de proefles",
+      "en": "trial class"
+    },
+    {
+      "kind": "noun",
+      "nl": "de beginnersgroep",
+      "en": "beginner group"
+    },
+    {
+      "kind": "noun",
+      "nl": "de trainer",
+      "en": "coach"
+    },
+    {
+      "kind": "noun",
+      "nl": "de sportzaal",
+      "en": "sports hall"
+    },
+    {
+      "kind": "noun",
+      "nl": "de kleedkamer",
+      "en": "changing room"
+    },
+    {
+      "kind": "noun",
+      "nl": "de zaalschoen",
+      "en": "indoor sports shoe"
+    },
+    {
+      "kind": "noun",
+      "nl": "de waterfles",
+      "en": "water bottle"
+    },
+    {
+      "kind": "noun",
+      "nl": "de warming-up",
+      "en": "warm-up"
+    },
+    {
+      "kind": "noun",
+      "nl": "de plank",
+      "en": "plank exercise"
+    },
+    {
+      "kind": "noun",
+      "nl": "het springtouw",
+      "en": "skipping rope"
+    },
+    {
+      "kind": "noun",
+      "nl": "het oefenmatje",
+      "en": "exercise mat"
+    },
+    {
+      "kind": "noun",
+      "nl": "het conditieniveau",
+      "en": "fitness level"
+    },
+    {
+      "kind": "noun",
+      "nl": "de groepstraining",
+      "en": "group training session"
+    },
+    {
+      "kind": "noun",
+      "nl": "de sporttas",
+      "en": "gym bag"
+    },
+    {
+      "kind": "noun",
+      "nl": "de contributie",
+      "en": "membership dues"
+    },
+    {
+      "kind": "verb",
+      "nl": "aanmoedigen; moedigde aan; aangemoedigd",
+      "en": "to encourage"
+    },
+    {
+      "kind": "verb",
+      "nl": "meetellen; telde mee; meegeteld",
+      "en": "to count towards something"
+    },
+    {
+      "kind": "verb",
+      "nl": "rekken; rekte; gerekt",
+      "en": "to stretch"
+    },
+    {
+      "kind": "verb",
+      "nl": "meedoen; deed mee; meegedaan",
+      "en": "to take part"
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "强调唯一选项",
+      "title_en": "Alleen … kunnen",
+      "zh": "把 alleen 放在要限制的时间或选项前，明确哪一项可行。",
+      "en": "Put alleen before the time or option you want to restrict, to specify which one works.",
+      "examples": [
+        {
+          "nl": "Ik kan alleen op woensdag meedoen.",
+          "zh": "我只能周三参加。",
+          "en": "I can only take part on Wednesday."
+        },
+        {
+          "nl": "Ik kan alleen de proefles volgen.",
+          "zh": "我只能参加试课。",
+          "en": "I can only attend the trial class."
+        }
+      ]
+    },
+    {
+      "title_zh": "补充另一点",
+      "title_en": "Bovendien",
+      "zh": "bovendien 用于补充一个支持前面选择的理由。放在主句开头时，变位动词紧跟在后。",
+      "en": "Use bovendien to add another reason for what you just said. At the start of a main clause it is followed by the finite verb.",
+      "examples": [
+        {
+          "nl": "De woensdagles is dichtbij. Bovendien begint die later.",
+          "zh": "周三的课离得近，而且开始得更晚。",
+          "en": "The Wednesday class is nearby. It also starts later."
+        },
+        {
+          "nl": "Ik kan rustig beginnen. Bovendien helpt de trainer mij met de oefeningen.",
+          "zh": "我可以慢慢开始，而且教练会指导我做练习。",
+          "en": "I can start gently. In addition, the coach helps me with the exercises."
+        }
+      ]
+    }
+  ],
+  "listening_title_nl": "Welke proefles past bij Eva?",
+  "dialogue": [
+    {
+      "speaker": "Eva",
+      "nl": "Ik wil graag weer sporten. Ik ben beginner en werk op maandag tot halfzeven. Welke groep past bij mij?"
+    },
+    {
+      "speaker": "Trainer",
+      "nl": "De groep op maandag begint om zes uur. Op woensdag om zeven uur hebben we een beginnersgroep."
+    },
+    {
+      "speaker": "Eva",
+      "nl": "Woensdag lukt. Ik kan om kwart voor zeven bij de sportzaal zijn. Is dat vroeg genoeg?"
+    },
+    {
+      "speaker": "Trainer",
+      "nl": "Ja, dat is precies goed. Meld je bij de ingang. Dan wijs ik je de kleedkamer."
+    },
+    {
+      "speaker": "Eva",
+      "nl": "Moet ik zelf iets meenemen? Ik heb zaalschoenen, maar geen oefenmatje."
+    },
+    {
+      "speaker": "Trainer",
+      "nl": "Neem je zaalschoenen en een waterfles mee. Een oefenmatje kun je bij ons lenen."
+    },
+    {
+      "speaker": "Eva",
+      "nl": "Fijn. Ik wil graag één proefles volgen. Daarna beslis ik of ik lid wil worden."
+    },
+    {
+      "speaker": "Trainer",
+      "nl": "Prima. Stuur uiterlijk dinsdagavond een bericht met je naam, dan kan ik een plek voor je vrijhouden."
+    }
+  ],
+  "speaking": [
+    {
+      "title_zh": "比较两个班次",
+      "title_en": "Compare two sessions",
+      "zh": "周二 18:00 的班离家近，但你 18:15 才下班。周四 19:00 的班远一点，却有初学者小组。说明取舍和理由。",
+      "en": "The Tuesday class at 18:00 is nearby, but you finish work at 18:15. Thursday at 19:00 is farther away but has a beginner group. Explain your choice and reasons.",
+      "example_nl": "Ik kan alleen op donderdag. Op dinsdag ben ik om zes uur nog aan het werk. Donderdag is verder weg, maar dan kan ik op tijd komen. Bovendien is er een beginnersgroep."
+    },
+    {
+      "title_zh": "确认试课安排",
+      "title_en": "Confirm a trial session",
+      "zh": "你准备参加周三的试课。向教练确认到达时间、要带什么，以及能否借练习垫。",
+      "en": "You plan to attend the Wednesday trial. Confirm when to arrive, what to bring, and whether you can borrow an exercise mat.",
+      "example_nl": "Klopt het dat ik rond kwart voor zeven bij de ingang moet zijn? Ik neem mijn zaalschoenen en een waterfles mee. Kan ik bij jullie een oefenmatje lenen?"
+    }
+  ],
+  "reading_title_nl": "Proeflessen in sportzaal De Es",
+  "reading": [
+    "Woensdag om 19.00 uur traint de beginnersgroep in sportzaal De Es. We beginnen rustig en leggen elke oefening uit. Je hoeft geen eigen oefenmatje mee te nemen. Zaalschoenen en water neem je wel zelf mee.",
+    "Op zaterdag om 09.30 uur is er een groepstraining voor mensen die de oefeningen al kennen. De training op zaterdag duurt een kwartier langer dan die op woensdag.",
+    "Wil je woensdag een proefles volgen? Stuur ons uiterlijk dinsdag om 20.00 uur je naam. Kom woensdag om 18.45 uur naar de hoofdingang. Is de deur dicht? Bel het nummer op het bord naast de deur."
+  ],
+  "reading_notes": {
+    "zh": "uiterlijk 表示“最晚”。op het bord naast de deur 指“门旁的告示牌上”。",
+    "en": "Uiterlijk means at the latest. Op het bord naast de deur means on the sign next to the door."
+  },
+  "writing": {
+    "title_zh": "给教练发报名消息",
+    "title_en": "Message the coach to sign up",
+    "zh": "写 45–65 个荷兰语词，请求参加周三试课。说明你的运动经验、为什么周三合适、你预计几点到，以及想借什么。",
+    "en": "Write 45–65 Dutch words requesting a Wednesday trial. Mention your experience, why Wednesday works, when you expect to arrive, and what you want to borrow.",
+    "example_nl": [
+      "Beste trainer,",
+      "Ik heet Lin en ik wil graag woensdag een proefles volgen. Ik heb al lang niet gesport, dus de beginnersgroep past goed bij mij. Woensdag kan ik om kwart voor zeven bij de ingang zijn. Ik neem mijn zaalschoenen en een waterfles mee. Kan ik een oefenmatje lenen?",
+      "Met vriendelijke groet, Lin"
+    ]
+  },
+  "knm": {
+    "nl": "Bij een sportvereniging kun je vragen naar een proefles, het niveau van de groep en de contributie. De afspraken kunnen per vereniging verschillen.",
+    "zh": "社区体育协会有时设有试课。报名之前可以向协会询问适合的水平、试课安排和会费。本课的班次和规定均为模拟。",
+    "en": "Local sports clubs sometimes offer trial classes. Before signing up, ask the club about the group level, trial arrangements and membership dues. The times and arrangements in this lesson are fictional."
+  },
+  "quizzes": {
+    "grammar": [
+      {
+        "prompt_nl": "Je bent alleen op woensdag vrij. Welke zin zegt dat?",
+        "options_nl": [
+          "Ik kan alleen op woensdag meedoen.",
+          "Ik kan ook op maandag meedoen.",
+          "Ik kan op woensdag niet meedoen."
+        ],
+        "correct_index": 0,
+        "accepted_nl": [],
+        "feedback_zh": "alleen op woensdag 把可参加的日期限定为周三。",
+        "feedback_en": "Alleen op woensdag limits availability to Wednesday."
+      },
+      {
+        "prompt_nl": "De groep is dichtbij. Bovendien ___ de les pas om zeven uur. (beginnen)",
+        "options_nl": [],
+        "correct_index": null,
+        "accepted_nl": [
+          "begint"
+        ],
+        "feedback_zh": "bovendien 位于句首，变位动词 begint 放在主语 de les 前。",
+        "feedback_en": "At the start of the clause, bovendien is followed by begint before the subject de les."
+      }
+    ],
+    "listening": [
+      {
+        "prompt_nl": "Waarom kan Eva niet op maandag meedoen?",
+        "options_nl": [
+          "De sportzaal is dicht.",
+          "Ze werkt tot halfzeven.",
+          "Ze heeft geen schoenen."
+        ],
+        "correct_index": 1,
+        "accepted_nl": [],
+        "feedback_zh": "周一的课六点开始，Eva 六点半才下班。",
+        "feedback_en": "Monday’s class starts at six, but Eva works until half past six."
+      },
+      {
+        "prompt_nl": "Wat kan Eva lenen?",
+        "options_nl": [
+          "Een waterfles.",
+          "Zaalschoenen.",
+          "Een oefenmatje."
+        ],
+        "correct_index": 2,
+        "accepted_nl": [],
+        "feedback_zh": "教练说练习垫可以借，鞋和水瓶要自带。",
+        "feedback_en": "The coach says she can borrow a mat and should bring her own shoes and bottle."
+      },
+      {
+        "prompt_nl": "Wat moet Eva uiterlijk dinsdagavond sturen?",
+        "options_nl": [
+          "Een bericht met haar naam.",
+          "Een foto van haar schoenen.",
+          "Een bewijs van betaling."
+        ],
+        "correct_index": 0,
+        "accepted_nl": [],
+        "feedback_zh": "教练需要姓名来预留位置。",
+        "feedback_en": "The coach needs her name to hold a place."
+      }
+    ],
+    "reading": [
+      {
+        "prompt_nl": "Waarom past woensdag beter bij een beginner?",
+        "options_nl": [
+          "Je kent de oefeningen dan al.",
+          "De oefeningen worden uitgelegd en de groep begint rustig.",
+          "De training duurt langer."
+        ],
+        "correct_index": 1,
+        "accepted_nl": [],
+        "feedback_zh": "周三班从较轻松的练习开始，并逐项讲解。",
+        "feedback_en": "The Wednesday group starts gently and explains the exercises."
+      },
+      {
+        "prompt_nl": "Je staat woensdag om 18.45 uur voor een dichte deur. Wat doe je?",
+        "options_nl": [
+          "Je wacht tot zaterdag.",
+          "Je loopt meteen naar de kleedkamer.",
+          "Je belt het nummer naast de deur."
+        ],
+        "correct_index": 2,
+        "accepted_nl": [],
+        "feedback_zh": "通知说门关着时拨打门边告示牌上的电话。",
+        "feedback_en": "The notice says to call the number on the sign by the door."
+      }
+    ],
+    "knm": [
+      {
+        "prompt_nl": "Je weet nog niet of de groep past. Wat kun je vragen?",
+        "options_nl": [
+          "Of je eerst een proefles kunt volgen.",
+          "Of alle leden hetzelfde werk doen.",
+          "Of iemand je waterfles wil houden."
+        ],
+        "correct_index": 0,
+        "accepted_nl": [],
+        "feedback_zh": "先询问是否可以参加试课。",
+        "feedback_en": "Ask whether you can try a class first."
+      },
+      {
+        "prompt_nl": "Waar vraag je naar de contributie?",
+        "options_nl": [
+          "Bij de bibliotheek.",
+          "Bij de sportvereniging.",
+          "Bij een andere deelnemer zonder het te controleren."
+        ],
+        "correct_index": 1,
+        "accepted_nl": [],
+        "feedback_zh": "向协会确认具体会费。",
+        "feedback_en": "Check the exact dues with the club."
+      }
+    ],
+    "review": [
+      {
+        "prompt_nl": "Ik kies woensdag, ___ ik maandag lang moet werken. (因为，从句)",
+        "options_nl": [],
+        "correct_index": null,
+        "accepted_nl": [
+          "omdat"
+        ],
+        "feedback_zh": "omdat 引出原因从句。",
+        "feedback_en": "Omdat introduces the reason clause."
+      },
+      {
+        "prompt_nl": "Welke indirecte vraag klopt?",
+        "options_nl": [
+          "Kunt u zeggen waar is de ingang?",
+          "Kunt u zeggen waar de ingang is?",
+          "Kunt u zeggen waar ingang is?"
+        ],
+        "correct_index": 1,
+        "accepted_nl": [],
+        "feedback_zh": "间接问句中主语在变位动词之前。",
+        "feedback_en": "In an indirect question, the subject comes before the finite verb."
+      },
+      {
+        "prompt_nl": "Als ik op tijd ben, ___ ik met de groep mee. (meedoen)",
+        "options_nl": [],
+        "correct_index": null,
+        "accepted_nl": [
+          "doe"
+        ],
+        "feedback_zh": "条件从句在前，主句用倒装；mee 位于句末。",
+        "feedback_en": "The opening conditional triggers inversion; mee goes at the end."
+      },
+      {
+        "prompt_nl": "Ik neem mijn schoenen mee, ___ ik ze al bij de sportzaal heb liggen. (除非)",
+        "options_nl": [],
+        "correct_index": null,
+        "accepted_nl": [
+          "tenzij"
+        ],
+        "feedback_zh": "tenzij 引出例外。",
+        "feedback_en": "Tenzij introduces an exception."
+      },
+      {
+        "prompt_nl": "Volgens de trainer begint de les om zeven uur. Waar komt de informatie vandaan?",
+        "options_nl": [
+          "Van de trainer.",
+          "Van de bibliotheek.",
+          "Van de klok bij de ingang."
+        ],
+        "correct_index": 0,
+        "accepted_nl": [],
+        "feedback_zh": "volgens 标明信息来源。",
+        "feedback_en": "Volgens identifies the source of the information."
+      }
+    ]
+  }
+}
