@@ -1,0 +1,395 @@
+{
+  "title_nl": "Met de buren praten over lawaai",
+  "topic_zh": "和邻居商量减少噪音",
+  "topic_en": "Discussing noise with neighbours and agreeing on a trial arrangement",
+  "level": "A2",
+  "words": [
+    {
+      "kind": "noun",
+      "nl": "de geluidsoverlast",
+      "en": "noise disturbance"
+    },
+    {
+      "kind": "noun",
+      "nl": "de bovenbuur",
+      "en": "upstairs neighbour"
+    },
+    {
+      "kind": "noun",
+      "nl": "het plafond",
+      "en": "ceiling"
+    },
+    {
+      "kind": "noun",
+      "nl": "het trappenhuis",
+      "en": "stairwell"
+    },
+    {
+      "kind": "noun",
+      "nl": "de luidspreker",
+      "en": "speaker"
+    },
+    {
+      "kind": "noun",
+      "nl": "het volume",
+      "en": "volume"
+    },
+    {
+      "kind": "noun",
+      "nl": "de koptelefoon",
+      "en": "headphones"
+    },
+    {
+      "kind": "noun",
+      "nl": "de bas",
+      "en": "bass"
+    },
+    {
+      "kind": "noun",
+      "nl": "de trilling",
+      "en": "vibration"
+    },
+    {
+      "kind": "noun",
+      "nl": "de rust",
+      "en": "quiet"
+    },
+    {
+      "kind": "noun",
+      "nl": "de nachtrust",
+      "en": "night-time rest"
+    },
+    {
+      "kind": "noun",
+      "nl": "de portiek",
+      "en": "shared entrance"
+    },
+    {
+      "kind": "noun",
+      "nl": "het geluidsniveau",
+      "en": "sound level"
+    },
+    {
+      "kind": "noun",
+      "nl": "de oefenruimte",
+      "en": "practice room"
+    },
+    {
+      "kind": "noun",
+      "nl": "de geluiddemper",
+      "en": "sound dampener"
+    },
+    {
+      "kind": "other",
+      "nl": "gehorig",
+      "en": "poorly soundproofed"
+    },
+    {
+      "kind": "verb",
+      "nl": "dreunen; dreunde; gedreund",
+      "en": "to thud or boom"
+    },
+    {
+      "kind": "verb",
+      "nl": "dempen; dempte; gedempt",
+      "en": "to muffle"
+    },
+    {
+      "kind": "verb",
+      "nl": "verplaatsen; verplaatste; verplaatst",
+      "en": "to move something to another place"
+    },
+    {
+      "kind": "verb",
+      "nl": "rekening houden met; hield rekening met; rekening gehouden met",
+      "en": "to take into account"
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "用替代办法",
+      "title_en": "In plaats van",
+      "zh": "in plaats van 用于说明拿什么代替原方案。代替的是一个动作时，可以接 te 加不定式。",
+      "en": "Use in plaats van to say what replaces the original option. When replacing an action, it can be followed by te and an infinitive.",
+      "examples": [
+        {
+          "nl": "Gebruik een koptelefoon in plaats van de luidspreker.",
+          "zh": "用耳机代替扬声器。",
+          "en": "Use headphones instead of the speaker."
+        },
+        {
+          "nl": "Kun je het volume lager zetten in plaats van de muziek helemaal uit te zetten?",
+          "zh": "你能把音量调低一些，不用完全关掉音乐吗？",
+          "en": "Could you turn the volume down instead of turning the music off altogether?"
+        }
+      ]
+    },
+    {
+      "title_zh": "说明适用时段",
+      "title_en": "Zolang",
+      "zh": "zolang 引出一个持续条件，表示“只要……一直如此”或“在……期间”。从句在前时，主句的变位动词紧跟从句。",
+      "en": "Zolang introduces an ongoing condition and means as long as or while. When the subordinate clause comes first, the finite verb of the main clause follows it.",
+      "examples": [
+        {
+          "nl": "Zolang ik werk, hoor ik de bas door het plafond.",
+          "zh": "我工作时一直能听见天花板上传来的低音。",
+          "en": "While I’m working, I can hear the bass through the ceiling."
+        },
+        {
+          "nl": "De luidspreker kan blijven staan zolang het geluid zacht is.",
+          "zh": "只要声音一直很轻，扬声器就可以留在那里。",
+          "en": "The speaker can stay there as long as the sound is quiet."
+        }
+      ]
+    }
+  ],
+  "listening_title_nl": "Kunnen we iets proberen?",
+  "dialogue": [
+    {
+      "speaker": "Noor",
+      "nl": "Hoi Amir, heb je even? Sinds maandag hoor ik rond halfnegen ’s avonds de bas door het plafond."
+    },
+    {
+      "speaker": "Amir",
+      "nl": "Dat kan kloppen. Ik oefen dan thuis met muziek. Merk je het alleen in de woonkamer?"
+    },
+    {
+      "speaker": "Noor",
+      "nl": "Ook in de slaapkamer. Ik werk deze week vroeg en probeer om negen uur te slapen."
+    },
+    {
+      "speaker": "Amir",
+      "nl": "Ik kan de luidspreker verplaatsen. Dan staat hij niet meer op de vloer."
+    },
+    {
+      "speaker": "Noor",
+      "nl": "Dat lijkt me goed. Kun je vanaf halfnegen ook een koptelefoon gebruiken?"
+    },
+    {
+      "speaker": "Amir",
+      "nl": "Ja, laten we dat tot en met vrijdag proberen. Overdag gebruik ik de luidspreker met een lager volume."
+    },
+    {
+      "speaker": "Noor",
+      "nl": "Fijn. Zal ik vrijdag even laten weten of het verschil maakt?"
+    },
+    {
+      "speaker": "Amir",
+      "nl": "Graag. Als je morgen nog veel hoort, stuur me dan een bericht."
+    }
+  ],
+  "speaking": [
+    {
+      "title_zh": "说清楚噪音和影响",
+      "title_en": "Describe the noise and its effect",
+      "zh": "你晚上八点半在卧室听见持续的低音，影响你早睡。告诉邻居声音发生的时间、地点和影响，并礼貌提出一个能试行的办法。",
+      "en": "You hear steady bass in the bedroom at 20:30, which makes it hard to sleep early. Tell your neighbour when and where you hear it, explain the impact and politely suggest one change to try.",
+      "example_nl": "Rond halfnegen hoor ik de bas in mijn slaapkamer. Ik moet vroeg op en kan dan moeilijk slapen. Zou je vanaf halfnegen een koptelefoon kunnen gebruiken?"
+    },
+    {
+      "title_zh": "协商另一个办法",
+      "title_en": "Agree on an alternative",
+      "zh": "邻居戴耳机不舒服。建议把音箱移离地板并调低音量，约定试到哪天和什么时候回访。",
+      "en": "Your neighbour finds headphones uncomfortable. Suggest moving the speaker off the floor and turning it down. Agree how long to try it and when to follow up.",
+      "example_nl": "Kunnen we het volume lager zetten en de luidspreker op een plank zetten? Laten we dat tot en met vrijdag proberen. Vrijdagavond laat ik weten of het helpt."
+    }
+  ],
+  "reading_title_nl": "Een afspraak voor deze week",
+  "reading": [
+    "Hoi Noor, ik heb de luidspreker op een plank gezet met een zachte mat eronder. Vanavond gebruik ik vanaf halfnegen een koptelefoon. Overdag zet ik de muziek zachter.",
+    "Donderdag oefen ik van zeven tot acht uur met iemand anders. We gebruiken dan de luidspreker. Wil je me donderdag een bericht sturen als je de bas in de slaapkamer nog hoort?",
+    "Vrijdag na zes uur ben ik thuis. Dan kunnen we bespreken of we deze afspraak ook volgende week willen gebruiken. Groet, Amir"
+  ],
+  "reading_notes": {
+    "zh": "met een zachte mat eronder 指在下方垫一块软垫。ook volgende week 表示下一周也继续。",
+    "en": "Met een zachte mat eronder means with a soft mat underneath. Ook volgende week means next week as well."
+  },
+  "writing": {
+    "title_zh": "反馈试行结果",
+    "title_en": "Report how the trial went",
+    "zh": "写 45–65 个荷兰语词告诉 Amir，晚上戴耳机有帮助，但周四 19:30 你仍在卧室听见低音。提出一个具体调整，并确认周五何时可以谈。",
+    "en": "Write 45–65 Dutch words telling Amir that the headphones helped in the evening, but that you still heard bass in the bedroom at 19:30 on Thursday. Suggest a specific adjustment and check when you can talk on Friday.",
+    "example_nl": [
+      "Hoi Amir,",
+      "Dank je wel voor het proberen. Met de koptelefoon hoor ik na halfnegen bijna niets meer. Donderdag om halfacht hoorde ik de bas nog wel in de slaapkamer. Kun je de luidspreker de volgende keer iets zachter zetten? Zullen we vrijdag om halfzeven kort bespreken hoe het deze week ging?",
+      "Groet, Noor"
+    ]
+  },
+  "knm": {
+    "nl": "Als je last hebt van geluid, kun je op een rustig moment uitleggen wat je hoort en samen een afspraak proberen. Bij een gesprek kun je eventueel hulp vragen via buurtbemiddeling als die in jouw buurt beschikbaar is.",
+    "zh": "遇到邻里噪音时，可以选一个平静的时间说明你听到什么，和对方商量一个试行方案。如果需要协助，可以了解社区是否有邻里调解服务。课中的时间均为模拟安排。",
+    "en": "For neighbourhood noise, choose a calm moment to explain what you hear and agree on a change to try. If you need help with the conversation, see whether neighbourhood mediation is available. The times in this lesson are fictional."
+  },
+  "quizzes": {
+    "grammar": [
+      {
+        "prompt_nl": "Welke zin biedt een alternatief voor de luidspreker?",
+        "options_nl": [
+          "Gebruik de luidspreker en de koptelefoon tegelijk.",
+          "Gebruik de koptelefoon in plaats van de luidspreker.",
+          "Zet de luidspreker harder."
+        ],
+        "correct_index": 1,
+        "accepted_nl": [],
+        "feedback_zh": "in plaats van 表示用耳机替代扬声器。",
+        "feedback_en": "In plaats van substitutes headphones for the speaker."
+      },
+      {
+        "prompt_nl": "Zolang het geluid zacht is, ___ de luidspreker blijven staan. (kunnen)",
+        "options_nl": [],
+        "correct_index": null,
+        "accepted_nl": [
+          "kan"
+        ],
+        "feedback_zh": "从句在前，主句用倒装，de luidspreker 是单数，搭配 kan。",
+        "feedback_en": "The opening subordinate clause triggers inversion. The singular subject takes kan."
+      }
+    ],
+    "listening": [
+      {
+        "prompt_nl": "Waar hoort Noor de bas behalve in de woonkamer?",
+        "options_nl": [
+          "In de keuken.",
+          "Buiten.",
+          "In de slaapkamer."
+        ],
+        "correct_index": 2,
+        "accepted_nl": [],
+        "feedback_zh": "Noor 说在卧室也能听到。",
+        "feedback_en": "Noor says she hears it in the bedroom too."
+      },
+      {
+        "prompt_nl": "Vanaf hoe laat gebruikt Amir een koptelefoon?",
+        "options_nl": [
+          "Vanaf halfnegen.",
+          "Vanaf acht uur.",
+          "Vanaf negen uur."
+        ],
+        "correct_index": 0,
+        "accepted_nl": [],
+        "feedback_zh": "Noor 提议 20:30 开始使用耳机，Amir 同意。",
+        "feedback_en": "Noor proposes 20:30 and Amir agrees."
+      },
+      {
+        "prompt_nl": "Wat wil Noor vrijdag laten weten?",
+        "options_nl": [
+          "Of ze eerder moet werken.",
+          "Of de verandering helpt.",
+          "Waar de luidspreker staat."
+        ],
+        "correct_index": 1,
+        "accepted_nl": [],
+        "feedback_zh": "Noor 会报告调整是否有用。",
+        "feedback_en": "Noor will report whether the changes help."
+      }
+    ],
+    "reading": [
+      {
+        "prompt_nl": "Waarom gebruikt Amir donderdag tussen zeven en acht de luidspreker?",
+        "options_nl": [
+          "Hij oefent met iemand anders.",
+          "Zijn koptelefoon is weg.",
+          "Noor is dan niet thuis."
+        ],
+        "correct_index": 0,
+        "accepted_nl": [],
+        "feedback_zh": "通知说周四这个时段他和别人一起练习。",
+        "feedback_en": "The message says he is practising with someone else during that hour."
+      },
+      {
+        "prompt_nl": "Wanneer is Amir vrijdag thuis om te praten?",
+        "options_nl": [
+          "Voor vier uur.",
+          "Om acht uur ’s ochtends.",
+          "Na zes uur."
+        ],
+        "correct_index": 2,
+        "accepted_nl": [],
+        "feedback_zh": "最后一段说周五六点后他在家。",
+        "feedback_en": "The last paragraph says he will be home after six on Friday."
+      }
+    ],
+    "knm": [
+      {
+        "prompt_nl": "Welke opening helpt het gesprek?",
+        "options_nl": [
+          "Jij doet altijd alles fout.",
+          "Ik hoor rond halfnegen de bas in mijn slaapkamer. Heb je even tijd?",
+          "Je mag nooit meer muziek luisteren."
+        ],
+        "correct_index": 1,
+        "accepted_nl": [],
+        "feedback_zh": "描述具体的声音和时间，方便双方讨论。",
+        "feedback_en": "Describe the sound and time so you can discuss them together."
+      },
+      {
+        "prompt_nl": "Praten lukt nog niet. Waar kun je eventueel hulp vragen als het beschikbaar is?",
+        "options_nl": [
+          "Bij buurtbemiddeling.",
+          "Bij de sporttrainer.",
+          "Bij de energieleverancier voor een meterstand."
+        ],
+        "correct_index": 0,
+        "accepted_nl": [],
+        "feedback_zh": "有条件时可向邻里调解服务寻求沟通协助。",
+        "feedback_en": "Neighbourhood mediation may help with the conversation if it is available."
+      }
+    ],
+    "review": [
+      {
+        "prompt_nl": "Ik stuur je een bericht, ___ ik de bas nog hoor. (因为，从句)",
+        "options_nl": [],
+        "correct_index": null,
+        "accepted_nl": [
+          "omdat"
+        ],
+        "feedback_zh": "omdat 引出原因从句。",
+        "feedback_en": "Omdat introduces the reason clause."
+      },
+      {
+        "prompt_nl": "Welke indirecte vraag heeft de juiste woordvolgorde?",
+        "options_nl": [
+          "Weet je hoe laat is Amir thuis?",
+          "Weet je hoe laat thuis Amir is?",
+          "Weet je hoe laat Amir thuis is?"
+        ],
+        "correct_index": 2,
+        "accepted_nl": [],
+        "feedback_zh": "间接问句中 is 放在从句末尾。",
+        "feedback_en": "In this indirect question is goes at the end of the subordinate clause."
+      },
+      {
+        "prompt_nl": "We proberen het tot en met vrijdag, ___ het geluid weer harder wordt. (除非)",
+        "options_nl": [],
+        "correct_index": null,
+        "accepted_nl": [
+          "tenzij"
+        ],
+        "feedback_zh": "tenzij 表示例外。",
+        "feedback_en": "Tenzij introduces the exception."
+      },
+      {
+        "prompt_nl": "Volgens Noor helpt de mat. Wie geeft die informatie?",
+        "options_nl": [
+          "Amir.",
+          "Noor.",
+          "De trainer."
+        ],
+        "correct_index": 1,
+        "accepted_nl": [],
+        "feedback_zh": "volgens Noor 表明信息来自 Noor。",
+        "feedback_en": "Volgens Noor gives Noor as the source."
+      },
+      {
+        "prompt_nl": "Ik wil rustig slapen. Bovendien ___ ik vroeg op. (staan)",
+        "options_nl": [],
+        "correct_index": null,
+        "accepted_nl": [
+          "sta"
+        ],
+        "feedback_zh": "bovendien 位于句首时，变位动词 sta 在 ik 前，op 放在句末。",
+        "feedback_en": "Bovendien at the start is followed by sta before ik, with op at the end."
+      }
+    ]
+  }
+}
