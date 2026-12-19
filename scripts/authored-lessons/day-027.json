@@ -1,0 +1,395 @@
+{
+  "title_nl": "Een mobiel abonnement kiezen",
+  "topic_zh": "比较手机套餐与总费用",
+  "topic_en": "Comparing mobile plans and checking the total cost",
+  "level": "A2",
+  "words": [
+    {
+      "kind": "noun",
+      "nl": "het mobiele abonnement",
+      "en": "mobile phone plan"
+    },
+    {
+      "kind": "noun",
+      "nl": "de databundel",
+      "en": "mobile data allowance"
+    },
+    {
+      "kind": "noun",
+      "nl": "de belminuut",
+      "en": "minute of calling time"
+    },
+    {
+      "kind": "noun",
+      "nl": "de simkaart",
+      "en": "SIM card"
+    },
+    {
+      "kind": "noun",
+      "nl": "de bundelgrens",
+      "en": "allowance limit"
+    },
+    {
+      "kind": "noun",
+      "nl": "het toestel",
+      "en": "handset"
+    },
+    {
+      "kind": "noun",
+      "nl": "de provider",
+      "en": "service provider"
+    },
+    {
+      "kind": "noun",
+      "nl": "de maandprijs",
+      "en": "monthly price"
+    },
+    {
+      "kind": "noun",
+      "nl": "de aansluitkosten",
+      "en": "activation fee"
+    },
+    {
+      "kind": "noun",
+      "nl": "het dataverbruik",
+      "en": "mobile data usage"
+    },
+    {
+      "kind": "noun",
+      "nl": "de gigabyte",
+      "en": "gigabyte"
+    },
+    {
+      "kind": "noun",
+      "nl": "de looptijd",
+      "en": "contract length"
+    },
+    {
+      "kind": "noun",
+      "nl": "het maandbedrag",
+      "en": "monthly amount"
+    },
+    {
+      "kind": "noun",
+      "nl": "het nummerbehoud",
+      "en": "number portability"
+    },
+    {
+      "kind": "noun",
+      "nl": "het bereik",
+      "en": "signal coverage"
+    },
+    {
+      "kind": "other",
+      "nl": "eenmalig",
+      "en": "one-time"
+    },
+    {
+      "kind": "verb",
+      "nl": "verhogen; verhoogde; verhoogd",
+      "en": "to increase"
+    },
+    {
+      "kind": "verb",
+      "nl": "overschrijden; overschreed; overschreden",
+      "en": "to exceed"
+    },
+    {
+      "kind": "verb",
+      "nl": "opwaarderen; waardeerde op; opgewaardeerd",
+      "en": "to top up"
+    },
+    {
+      "kind": "verb",
+      "nl": "verbruiken; verbruikte; verbruikt",
+      "en": "to use up"
+    }
+  ],
+  "grammar": [
+    {
+      "title_zh": "比较数量",
+      "title_en": "Meer / minder … dan",
+      "zh": "用 meer 或 minder 加名词和 dan，对比两个方案的数量。保留单位可以让对方明白你比较的是流量还是费用。",
+      "en": "Use meer or minder with a noun and dan to compare quantities. State the unit so it is clear whether you mean data or cost.",
+      "examples": [
+        {
+          "nl": "De tweede bundel heeft meer data dan de eerste.",
+          "zh": "第二个套餐的流量比第一个多。",
+          "en": "The second plan has more data than the first."
+        },
+        {
+          "nl": "Bij Start betaal ik in de eerste maand minder dan bij Ruim.",
+          "zh": "Start 套餐首月费用比 Ruim 低。",
+          "en": "With Start I pay less in the first month than with Ruim."
+        }
+      ]
+    },
+    {
+      "title_zh": "说明由什么决定",
+      "title_en": "Het hangt ervan af of …",
+      "zh": "如果选择取决于某个尚未确定的是非问题，可以用 het hangt ervan af of。of 从句采用从句语序。",
+      "en": "Use het hangt ervan af of when your choice depends on an unresolved yes-or-no question. The clause after of uses subordinate word order.",
+      "examples": [
+        {
+          "nl": "Het hangt ervan af of ik onderweg vaak video’s kijk.",
+          "zh": "这取决于我在路上是否经常看视频。",
+          "en": "It depends on whether I often watch videos while travelling."
+        },
+        {
+          "nl": "Het hangt ervan af of de aansluitkosten bij de prijs zijn inbegrepen.",
+          "zh": "这取决于价格是否包含开通费。",
+          "en": "It depends on whether the activation fee is included in the price."
+        }
+      ]
+    }
+  ],
+  "listening_title_nl": "Hoeveel data heb ik nodig?",
+  "dialogue": [
+    {
+      "speaker": "Noor",
+      "nl": "Ik wil mijn eigen telefoon blijven gebruiken. Vorige maand heb ik zeven gigabyte verbruikt. Welke bundel past daarbij?"
+    },
+    {
+      "speaker": "Medewerker",
+      "nl": "Start heeft vijf gigabyte voor tien euro per maand. Ruim heeft tien gigabyte voor dertien euro per maand."
+    },
+    {
+      "speaker": "Noor",
+      "nl": "Dan past Ruim beter bij mijn gebruik. Betaal ik de eerste maand alleen dertien euro?"
+    },
+    {
+      "speaker": "Medewerker",
+      "nl": "Nee, bij Ruim betaal je ook eenmalig vijf euro aansluitkosten. De eerste maand betaal je dus achttien euro."
+    },
+    {
+      "speaker": "Noor",
+      "nl": "En als ik thuis vaker wifi gebruik, kan ik dan later naar Start?"
+    },
+    {
+      "speaker": "Medewerker",
+      "nl": "Bij dit voorbeeld kan dat na de eerste maand. Vraag de wijziging aan vóór de nieuwe maand begint."
+    },
+    {
+      "speaker": "Noor",
+      "nl": "Ik wil ook mijn huidige telefoonnummer houden. Waar kan ik dat aangeven?"
+    },
+    {
+      "speaker": "Medewerker",
+      "nl": "Vink bij het aanmelden nummerbehoud aan. Controleer vóór je bevestigt welk nummer je hebt ingevuld."
+    }
+  ],
+  "speaking": [
+    {
+      "title_zh": "比较两个套餐",
+      "title_en": "Compare two plans",
+      "zh": "你每月用 7 GB，预算是首月不超过 20 欧元。对比 Start 和 Ruim 的月费、首月费用及流量。选一个并解释。",
+      "en": "You use 7 GB a month and have a €20 first-month budget. Compare the monthly prices, first-month cost and data allowance for Start and Ruim. Choose one and explain why.",
+      "example_nl": "Start kost minder per maand, maar vijf gigabyte is voor mij niet genoeg. Ruim heeft tien gigabyte. Met de aansluitkosten betaal ik de eerste maand achttien euro. Dat past bij mijn budget."
+    },
+    {
+      "title_zh": "确认变更和保号",
+      "title_en": "Check switching and keeping your number",
+      "zh": "你想保留自己的手机和号码，之后可能改成较小套餐。向客服确认在哪里填写保号，并问何时可以换套餐。",
+      "en": "You want to keep your phone and number and might move to the smaller plan later. Confirm where to request number portability and ask when you can switch plans.",
+      "example_nl": "Ik gebruik mijn eigen toestel en wil mijn nummer houden. Waar geef ik dat aan? Het hangt ervan af of ik thuis vaker wifi kan gebruiken. Kan ik na de eerste maand naar Start?"
+    }
+  ],
+  "reading_title_nl": "Twee voorbeeldbundels",
+  "reading": [
+    "Start: 5 GB per maand voor €10. Geen aansluitkosten in dit voorbeeld. Ruim: 10 GB per maand voor €13, plus eenmalig €5 aansluitkosten. Bij beide bundels gebruik je je eigen toestel.",
+    "Kies je Ruim? In de eerste maand staat er €18 op de rekening. Vanaf de tweede maand betaal je €13 zolang je dezelfde bundel houdt. Extra data is in dit voorbeeld niet automatisch inbegrepen.",
+    "Wil je je nummer houden? Geef bij je aanmelding aan dat je nummerbehoud wilt. Lees vóór je bevestigt de samenvatting. Daar staan het maandbedrag, de eenmalige kosten en het gekozen nummer."
+  ],
+  "reading_notes": {
+    "zh": "vanaf de tweede maand 表示从第二个月起。zolang 指某个条件继续满足期间。",
+    "en": "Vanaf de tweede maand means from the second month onwards. Zolang means while a condition continues to be true."
+  },
+  "writing": {
+    "title_zh": "询问套餐细节",
+    "title_en": "Ask about the plan details",
+    "zh": "你每月大约用 7 GB，首月预算 20 欧元。写 45–65 个荷兰语词说明你倾向哪个套餐和原因，确认首月及之后的费用，并询问怎么保留号码。",
+    "en": "You use about 7 GB a month and your first-month budget is €20. Write 45–65 Dutch words saying which plan you prefer and why. Check the first-month and later costs and ask how to keep your number.",
+    "example_nl": [
+      "Beste medewerker,",
+      "Ik gebruik ongeveer zeven gigabyte per maand. Daarom denk ik dat Ruim beter bij mij past dan Start. Klopt het dat ik de eerste maand achttien euro betaal en daarna dertien euro per maand? Ik wil mijn eigen telefoon blijven gebruiken. Kunt u mij vertellen hoe ik mijn huidige nummer kan houden?",
+      "Met vriendelijke groet, Noor"
+    ]
+  },
+  "knm": {
+    "nl": "Controleer bij een abonnement het maandbedrag, eenmalige kosten en de voorwaarden voor nummerbehoud. Gebruik de samenvatting van je gekozen aanbod.",
+    "zh": "办理手机套餐时，可以在确认前查看月费、一次性费用和保留号码的条件。本课的套餐、费用和变更流程均为模拟。",
+    "en": "Before confirming a Dutch mobile plan, check the monthly price, one-time charges and conditions for keeping your number. The plans, prices and procedures in this lesson are fictional."
+  },
+  "quizzes": {
+    "grammar": [
+      {
+        "prompt_nl": "Welke zin zegt dat Ruim meer data heeft dan Start?",
+        "options_nl": [
+          "Ruim heeft minder data dan Start.",
+          "Ruim heeft meer data dan Start.",
+          "Ruim heeft evenveel data als Start."
+        ],
+        "correct_index": 1,
+        "accepted_nl": [],
+        "feedback_zh": "meer data dan 表示流量更多。",
+        "feedback_en": "Meer data dan means more data than the other plan."
+      },
+      {
+        "prompt_nl": "Het hangt ervan af ___ ik vaak onderweg ben. (是否)",
+        "options_nl": [],
+        "correct_index": null,
+        "accepted_nl": [
+          "of"
+        ],
+        "feedback_zh": "这里不确定的是一个是非问题，所以用 of。",
+        "feedback_en": "Use of because the uncertainty is a yes-or-no question."
+      }
+    ],
+    "listening": [
+      {
+        "prompt_nl": "Waarom past Ruim beter bij Noors gebruik van vorige maand?",
+        "options_nl": [
+          "Ze heeft zeven gigabyte gebruikt.",
+          "Ze heeft geen data gebruikt.",
+          "Ze heeft precies vijf gigabyte gebruikt."
+        ],
+        "correct_index": 0,
+        "accepted_nl": [],
+        "feedback_zh": "Noor 用了 7 GB，超过 Start 的 5 GB。",
+        "feedback_en": "Noor used 7 GB, above Start’s 5 GB allowance."
+      },
+      {
+        "prompt_nl": "Hoeveel betaalt Noor bij Ruim in de eerste maand?",
+        "options_nl": [
+          "Vijf euro.",
+          "Dertien euro.",
+          "Achttien euro."
+        ],
+        "correct_index": 2,
+        "accepted_nl": [],
+        "feedback_zh": "首月 13 欧元再加一次性 5 欧元。",
+        "feedback_en": "Add the one-time €5 charge to the €13 monthly price."
+      },
+      {
+        "prompt_nl": "Wanneer kan Noor in dit voorbeeld naar Start?",
+        "options_nl": [
+          "Zodra ze de vraag stelt.",
+          "Na de eerste maand.",
+          "Pas na een jaar."
+        ],
+        "correct_index": 1,
+        "accepted_nl": [],
+        "feedback_zh": "客服说第一个月结束后可以换。",
+        "feedback_en": "The representative says she can switch after the first month."
+      }
+    ],
+    "reading": [
+      {
+        "prompt_nl": "Welke extra kosten heeft Start in dit voorbeeld?",
+        "options_nl": [
+          "Vijf euro aansluitkosten.",
+          "Dertien euro aansluitkosten.",
+          "Geen aansluitkosten."
+        ],
+        "correct_index": 2,
+        "accepted_nl": [],
+        "feedback_zh": "第一段明确写着 Start 无开通费。",
+        "feedback_en": "The first paragraph says Start has no activation fee."
+      },
+      {
+        "prompt_nl": "Waar controleer je de prijs en het gekozen nummer vóór je bevestigt?",
+        "options_nl": [
+          "In de samenvatting van je aanmelding.",
+          "Op het scherm van je oude toestel.",
+          "In het overzicht van je dataverbruik."
+        ],
+        "correct_index": 0,
+        "accepted_nl": [],
+        "feedback_zh": "在申请摘要中可以同时核对费用和号码。",
+        "feedback_en": "The sign-up summary shows both the charges and selected number."
+      }
+    ],
+    "knm": [
+      {
+        "prompt_nl": "Twee pakketten kosten per maand evenveel. Wat kan hun eerste rekening toch verschillend maken?",
+        "options_nl": [
+          "De kleur van je telefoon.",
+          "Eenmalige aansluitkosten.",
+          "De dag van de week."
+        ],
+        "correct_index": 1,
+        "accepted_nl": [],
+        "feedback_zh": "一次性开通费可能只在首张账单出现。",
+        "feedback_en": "A one-time activation fee can change the first bill."
+      },
+      {
+        "prompt_nl": "Je wilt je nummer houden. Wat doe je vóór je bevestigt?",
+        "options_nl": [
+          "Je controleert de optie voor nummerbehoud en je ingevulde nummer.",
+          "Je kiest zomaar een nieuw nummer.",
+          "Je kijkt alleen naar het aantal gigabytes."
+        ],
+        "correct_index": 0,
+        "accepted_nl": [],
+        "feedback_zh": "先核对保号选项和填写的号码。",
+        "feedback_en": "Check the portability option and the number you entered."
+      }
+    ],
+    "review": [
+      {
+        "prompt_nl": "Ik kies Ruim, ___ ik zeven gigabyte nodig heb. (因为，从句)",
+        "options_nl": [],
+        "correct_index": null,
+        "accepted_nl": [
+          "omdat"
+        ],
+        "feedback_zh": "omdat 引出原因。",
+        "feedback_en": "Omdat introduces a reason."
+      },
+      {
+        "prompt_nl": "Welke indirecte vraag klopt?",
+        "options_nl": [
+          "Kunt u zeggen hoeveel kost het?",
+          "Kunt u zeggen hoeveel het kost?",
+          "Kunt u zeggen hoeveel het kost het?"
+        ],
+        "correct_index": 1,
+        "accepted_nl": [],
+        "feedback_zh": "间接问句中 kost 放在从句末尾。",
+        "feedback_en": "In the indirect question, kost goes at the end."
+      },
+      {
+        "prompt_nl": "Ik gebruik thuis wifi in plaats van mobiele data te ___. (gebruiken)",
+        "options_nl": [],
+        "correct_index": null,
+        "accepted_nl": [
+          "gebruiken"
+        ],
+        "feedback_zh": "in plaats van 可接 te 加动词原形。",
+        "feedback_en": "In plaats van can be followed by te and an infinitive."
+      },
+      {
+        "prompt_nl": "Volgens het overzicht kost Ruim dertien euro per maand. Waar staat deze informatie?",
+        "options_nl": [
+          "Op de simkaart.",
+          "Bij een buurman.",
+          "In het overzicht."
+        ],
+        "correct_index": 2,
+        "accepted_nl": [],
+        "feedback_zh": "volgens het overzicht 指明信息来自费用概览。",
+        "feedback_en": "Volgens het overzicht identifies the overview as the source."
+      },
+      {
+        "prompt_nl": "Als ik mijn nummer wil houden, ___ ik dat bij mijn aanmelding aan. (aangeven)",
+        "options_nl": [],
+        "correct_index": null,
+        "accepted_nl": [
+          "geef"
+        ],
+        "feedback_zh": "条件从句在前，主句用倒装，前缀 aan 在句末。",
+        "feedback_en": "The opening condition triggers inversion, with aan at the end."
+      }
+    ]
+  }
+}
